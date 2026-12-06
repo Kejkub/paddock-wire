@@ -399,7 +399,7 @@ table.rt tr.dnf td:nth-child(2){color:var(--mute);text-decoration:line-through}
 .ah-m{min-width:0;flex:1}.ah-m>b{display:block;font-size:14.5px;margin-bottom:5px}
 .ah-s{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px}.ah-s i{font-style:normal;font-size:12.5px;color:var(--kcfd3dc)}.ah-s .gb{font-size:10px;padding:2px 7px}
 .ah-o{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:5px 10px;border-radius:8px;background:var(--k1d2027);color:var(--kcfd3dc);line-height:1.3}
-.ah-o.up{background:#2fd27a1c;color:var(--cG)}.ah-o.mv{background:#38bdf81c;color:#38bdf8}.ah-o.dn{background:#ff6b6b1c;color:var(--cR)}
+.ah-o.jn{background:#facc151c;color:#facc15;margin-right:6px}.ah-o.jn::before{content:"＋ "}.ah-o.up,.ah-o.up2{background:#2fd27a1c;color:var(--cG)}.ah-o.mv{background:#38bdf81c;color:#38bdf8}.ah-o.dn{background:#ff6b6b1c;color:var(--cR)}
 @media(max-width:700px){.ah-hero{padding:16px}.ah-ht h3{font-size:17px}.ah-car{width:60%;opacity:.55}.ah-st{margin-top:40px}.ah-st div{min-width:0;flex:1;padding:8px 10px}.ah-st b{font-size:20px}.ah-g{grid-template-columns:1fr}.ah-tl{padding-left:22px}.ah-y:before{left:-22px}}
 
 @media(min-width:701px){.tab{padding:0 11px!important;font-size:12.5px!important;letter-spacing:.5px!important;white-space:nowrap;flex:0 0 auto}}
@@ -644,7 +644,7 @@ html[data-theme=light] .rip{background:rgba(0,0,0,.14)}
 .hmwrap{overflow-x:auto}
 .hm{border-collapse:separate;border-spacing:3px;font-size:12px;width:100%}
 .hm th{font-weight:700;color:var(--mute);font-size:11px;padding:2px 0}.hm th.hmn{text-align:left;white-space:nowrap;padding-right:10px;font-size:13px;color:var(--hi);position:sticky;left:0;background:var(--k12141a)}
-.hm td{text-align:center;min-width:30px;height:28px;border-radius:6px;font-weight:800;background:var(--k1b1e25);color:var(--txt)}
+.hm th.hmh{vertical-align:bottom;min-width:30px}.hm th.hmh .hmf{display:block;line-height:0;margin-bottom:3px}.hm th.hmh .hmf .flg,.hm th.hmh .hmf img{width:20px;height:14px;border-radius:2px}.hm th.hmh sup{font-size:8px;color:var(--red);margin-left:1px}.hm td.hms{box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}.hm td{text-align:center;min-width:30px;height:28px;border-radius:6px;font-weight:800;background:var(--k1b1e25);color:var(--txt)}
 .cdf.up{color:#34d399;font-weight:800}.cdf.dn{color:#f87171;font-weight:800}.stnote{margin:12px 2px 0;font-size:12px;color:var(--mute);line-height:1.5}.cbc{min-width:170px}.cbt{position:relative;height:20px;border-radius:10px;background:#ffffff14;overflow:hidden}.cbt span{position:absolute;left:0;top:0;bottom:0;border-radius:10px;opacity:.9}.cbt em{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:12px;color:#fff;text-shadow:0 1px 2px #000b}.stt.ctr th:not(.l),.stt.ctr td:not(.l){text-align:center}.stt.cmp td.pcl{position:relative;background:hsl(calc(var(--q)*125) 50% 30%);color:#fff;font-weight:800;font-size:13px;padding:12px 8px}.stt.cmp td.bad{color:#f87171;font-weight:800}.stt.cmp td.pall{box-shadow:inset 2px 0 0 #ffffff22,inset -2px 0 0 #ffffff22;font-size:14px}.eteams{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--mute)}.eteams span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .hm td.hm1,.stlg i.hm1{background:#f5c542;color:#1a1400}.hm td.hm3,.stlg i.hm3{background:#9aa3b5;color:#10131a}.hm td.hmp,.stlg i.hmp{background:#1f7a4d;color:#fff}.hm td.hmn,.stlg i.hmn{background:var(--k23262f);color:var(--mute)}.hm td.hmx,.stlg i.hmx{background:#a3201a;color:#fff;font-size:10px}.hm td.hm0{opacity:.4}
 .hmd{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px}
@@ -677,7 +677,13 @@ html[data-theme=light] .rip{background:rgba(0,0,0,.14)}
 @media(prefers-reduced-motion:reduce){.fxrun *{animation:none!important}.rip{display:none}.rv{opacity:1!important}#tabInd{transition:none}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 .as-car:has(img+img){width:52%;flex-direction:row;align-items:center;justify-content:flex-end;gap:2%}.as-car:has(img+img) img,.as-car:has(img+img) img:first-child:not(:only-child),.as-car:has(img+img) img+img{width:49%;max-width:none;margin:0;object-fit:contain}
 .ah-car:has(img+img){width:60%;flex-direction:row;align-items:center;justify-content:flex-end;gap:2%}.ah-car:has(img+img) img,.ah-car:has(img+img) img+img{width:49%;max-width:none}
-@media(max-width:700px){.as-car:has(img+img),.ah-car:has(img+img){width:80%}}
+/* 3+ cars in one academy: shrink them to fit in a single row and keep the title clear of them */
+.ah-car:has(img:nth-child(3)),.as-car:has(img:nth-child(3)){width:62%;flex-wrap:nowrap;gap:1%}
+.ah-car:has(img:nth-child(3)) img,.ah-car:has(img:nth-child(3)) img+img,.as-car:has(img:nth-child(3)) img,.as-car:has(img:nth-child(3)) img:first-child:not(:only-child),.as-car:has(img:nth-child(3)) img+img{flex:1 1 0;width:auto;min-width:0;max-width:32%;margin:0}
+.ah-car:has(img:nth-child(4)),.as-car:has(img:nth-child(4)){width:68%}
+.ah-car:has(img:nth-child(4)) img,.ah-car:has(img:nth-child(4)) img+img,.as-car:has(img:nth-child(4)) img,.as-car:has(img:nth-child(4)) img+img{max-width:27%}
+.ah-hero:has(.ah-car img:nth-child(3)) .ah-ht,.as-h:has(.as-car img:nth-child(3)) .as-ht{max-width:34%}
+@media(max-width:700px){.as-car:has(img+img),.ah-car:has(img+img){width:80%}.ah-hero:has(.ah-car img:nth-child(3)) .ah-ht,.as-h:has(.as-car img:nth-child(3)) .as-ht{max-width:100%}.ah-car:has(img:nth-child(3)),.as-car:has(img:nth-child(3)){position:static;transform:none;translate:none;width:100%;opacity:1;margin-top:12px;justify-content:center}.ah-st:has(~ .ah-car:has(img:nth-child(3))){margin-top:12px}}
 .ah-hero{padding:16px 22px}.ah-st{margin-top:16px}.ah-car{transform:none;translate:0 -50%}
 @media(max-width:700px){.ah-hero{padding:14px 16px}.ah-st{margin-top:14px}}
 
@@ -781,7 +787,7 @@ html[data-theme=light] .st tr.champ td{background:rgba(214,158,20,.16);border-co
 .tce-b{padding:6px 14px 16px;border-top:1px solid var(--line)}
 .tce-ers{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 6px}
 .tce-ch{padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:12px;font-weight:700}.tce-ch.on{background:#fff;color:#000;border-color:#fff}
-.tce-add{display:inline-flex;gap:6px;align-items:center;margin-left:auto}.tce-add input,.tce-add select{padding:6px 8px;min-width:130px}
+.tce-add{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;margin-left:auto;max-width:100%}.tce-add .btn{white-space:nowrap;flex:0 0 auto}.tce-ers{flex-wrap:wrap}.tce-add input,.tce-add select{padding:6px 8px;min-width:130px}
 .tce-n{color:var(--mute);font-size:12.5px;line-height:1.5;margin:4px 0 10px}
 .tce-pn.lt b{color:#10131a;text-shadow:none}.tce-warn{margin:-4px 0 10px;padding:8px 12px;border-radius:10px;background:#f5c54222;border:1px solid #f5c54255;color:var(--gold);font-size:12.5px}.tce-prev{position:relative;height:118px;border-radius:12px;overflow:hidden;margin-bottom:12px}
 .tce-prev .tpc{position:absolute;right:14px;bottom:6px;height:78%;width:auto;max-width:62%;filter:drop-shadow(0 8px 10px rgba(0,0,0,.5))}
@@ -1038,7 +1044,7 @@ try{var S=JSON.parse(localStorage.getItem("pw_f1m24_settings_v1")||"null");if(S&
 </div><aside class="xside" id="xSide"></aside></div>
   </section>
 </main>
-<footer class="verFoot">Paddock Wire · <span data-appver="foot">version 0.6.0 (early access)</span> · <a href="#" data-wiki="" style="color:inherit;text-decoration:underline">Wiki</a> · <a href="#" data-clog="1" style="color:inherit;text-decoration:underline">Changelog</a> · <a href="#" id="openGuide" style="color:inherit;text-decoration:underline">Przewodnik</a></footer><div id="cornerLinks"><a href="https://discord.com/users/414150520899502082" target="_blank" rel="noopener" title="Discord"><span class="ic ic-dc"></span>Discord</a><a href="https://github.com/Kejkub/paddock-wire" target="_blank" rel="noopener" title="GitHub"><span class="ic ic-gh"></span>GitHub</a><a href="https://ko-fi.com/kakub" target="_blank" rel="noopener" title="Ko-fi"><span class="ic ic-kf"></span>Ko-fi</a></div>
+<footer class="verFoot">Paddock Wire · <span data-appver="foot">version 0.7.0 (early access)</span> · <a href="#" data-wiki="" style="color:inherit;text-decoration:underline">Wiki</a> · <a href="#" data-clog="1" style="color:inherit;text-decoration:underline">Changelog</a> · <a href="#" id="openGuide" style="color:inherit;text-decoration:underline">Przewodnik</a></footer><div id="cornerLinks"><a href="https://discord.com/users/414150520899502082" target="_blank" rel="noopener" title="Discord"><span class="ic ic-dc"></span>Discord</a><a href="https://github.com/Kejkub/paddock-wire" target="_blank" rel="noopener" title="GitHub"><span class="ic ic-gh"></span>GitHub</a><a href="https://ko-fi.com/kakub" target="_blank" rel="noopener" title="Ko-fi"><span class="ic ic-kf"></span>Ko-fi</a></div>
 
 <div id="dropOverlay">Upuść plik z danymi tutaj</div>
 <div id="busy"><div class="spin"></div><span id="busyTxt">Pracuję…</span></div>
@@ -1056,7 +1062,7 @@ try{var S=JSON.parse(localStorage.getItem("pw_f1m24_settings_v1")||"null");if(S&
   <div class="gf-foot"><button class="btn sm" id="gfLogs">Skopiuj logi</button><button class="btn sm" id="gfSet">Ustawienia</button><button class="btn red" id="gfRetry">Spróbuj ponownie</button><button class="btn" id="gfClose">Zamknij</button></div>
 </div></div>
 <div class="modal" id="welcome"><div class="sheet wl-sheet" role="dialog" aria-label="Przewodnik po portalu">
-  <div class="wl-head"><span class="wl-badge" data-appver="badge">VERSION 0.6.0 (early access)</span><h2>Witaj w Paddock <b>Wire</b></h2>
+  <div class="wl-head"><span class="wl-badge" data-appver="badge">VERSION 0.7.0 (early access)</span><h2>Witaj w Paddock <b>Wire</b></h2>
     <p>Fikcyjny polski portal o F1, F2 i F3, który opowiada historię Twojej kariery na podstawie wczytanego zapisu gry.</p></div>
   <div class="wl-body">
     <h3>Szybki start</h3>
@@ -1799,7 +1805,7 @@ function extractFromDb(db){
       members:cur0.filter(r=>r.TeamID===tid).sort((a,b)=>((pcol?a[pcol]:99)||99)-((pcol?b[pcol]:99)||99)).map(r=>{ const id=r.StaffID, ps=pcol?r[pcol]:null;
         const jr=(jc[id]||[]).filter(x=>tf[x.TeamID]>1).map(x=>{ const J=juniors&&juniors["f"+tf[x.TeamID]], jd=J&&J.drivers.find(d=>d.id===id); return {formula:tf[x.TeamID],team:tn(x.TeamID),pos:jd?jd.pos:null,points:jd?jd.points:null}; });
         const f1d=drivers.find(d=>d.id===id);
-        return {id,name:staffName[id]||("#"+id),role:ps!=null&&ps<=2?"główny":(jr.length||(ageOf(id)!=null&&ageOf(id)<=22))?"akademia":(ageOf(id)!=null?"rezerwowy":(ps!=null&&ps<=4?"rezerwowy":"akademia")),pos:ps,end:ecol?r[ecol]:null,age:ageOf(id),junior:jr,f1pos:f1d?f1d.pos:null,f1pts:f1d?f1d.points:null}; })}));
+        return {id,name:staffName[id]||("#"+id),role:ps!=null&&ps<=2?"główny":(jr.length||(ageOf(id)!=null&&ageOf(id)<=22))?"akademia":(ageOf(id)!=null?"rezerwowy":(ps!=null&&ps<=4?"rezerwowy":"akademia")),pos:ps,end:ecol?r[ecol]:null,since:(()=>{ const d=excelDay(r.StartDay); return d?+d.slice(0,4):null; })(),age:ageOf(id),junior:jr,f1pos:f1d?f1d.pos:null,f1pts:f1d?f1d.points:null}; })}));
     diag.push("Składy zespołów F1: "+squads.length+" zespołów, "+squads.reduce((a,q)=>a+q.members.length,0)+" kierowców");
   }catch(e){ diag.push("! Juniorzy/składy: "+e.message); }
 
@@ -1821,7 +1827,10 @@ function extractFromDb(db){
       Object.values(g).forEach(L=>{ if(L.length<2) return; const mx=L.reduce((m,x)=>x.st>m.st?x:m,L[0]); L.forEach(x=>{ if(x!==mx){ x.pos=null; x.pts=x.pts0; } else { x.pts=x.pts-L.filter(y=>y!==mx).reduce((t,y)=>t+y.pts0,0); } }); });
       a.sort((x,y)=>x.s-y.s||x.f-y.f); });
     const careers={}; if(chT) rows(chT).forEach(r=>{ if(!hist[r.StaffID]) return; const y=v=>{ const d=excelDay(v); return d?+d.slice(0,4):null; };
-      (careers[r.StaffID]=careers[r.StaffID]||[]).push({t:tn(r.TeamID),f:tf[r.TeamID]||1,a:y(r.StartDay),b:r.EndDay!=null?y(r.EndDay):null,r:r.PosInTeam}); });
+      /* a contract that ends on 1 January does not cover that year, and a contract that ends the day it starts never existed (a driver left without a seat) */
+      if(r.EndDay!=null&&r.StartDay!=null&&+r.EndDay<=+r.StartDay) return;
+      const ed=r.EndDay!=null?excelDay(r.EndDay):null, eb=ed?(ed.slice(5)==="01-01"?+ed.slice(0,4)-1:+ed.slice(0,4)):null;
+      (careers[r.StaffID]=careers[r.StaffID]||[]).push({t:tn(r.TeamID),f:tf[r.TeamID]||1,a:y(r.StartDay),b:r.EndDay!=null?eb:null,r:r.PosInTeam}); });
     Object.values(careers).forEach(a=>a.sort((x,y)=>(x.a||0)-(y.a||0)));
     // wyniki bieżącego sezonu per kierowca
     const qT3=names.find(n=>/^Races_QualifyingResults$/i.test(n));
@@ -1878,7 +1887,7 @@ function extractFromDb(db){
     try{ const bT=names.find(x=>/^Staff_Driver_RaceRecordBeforeGameStart$/i.test(x)), sT=names.find(x=>/^Staff_Driver_RaceRecordSinceGameStart$/i.test(x));
       const rc=tn=>{ const o={}; if(!tn) return o; const F=hasCol(T[tn],/^Formula$/i); rows(tn).forEach(r=>{ if(F&&+r[F]!==1) return; o[r.StaffID]=[r.TotalStarts||0,r.TotalWins||0,r.TotalPodiums||0,r.TotalPoles||0,r.TotalFastestLaps||0,r.TotalPointsScored||0]; }); return o; };
       pdata.car={b:rc(bT),s:rc(sT)}; }catch(e){ pdata.car=null; }
-    try{ const gdR=names.find(x=>/^Staff_GameData$/i.test(x)), rcR=gdR&&hasCol(T[gdR],/^Retired$/i); pdata.ret=rcR?rows(gdR).filter(r=>r[rcR]&&hist[r.StaffID]&&hist[r.StaffID].some(x=>x.f===1)).map(r=>r.StaffID):[]; }catch(e){ pdata.ret=[]; }
+    try{ const gdR=names.find(x=>/^Staff_GameData$/i.test(x)), rcR=gdR&&hasCol(T[gdR],/^Retired$/i); pdata.ret=rcR?rows(gdR).filter(r=>r[rcR]&&hist[r.StaffID]&&hist[r.StaffID].some(x=>x.f===1)).map(r=>r.StaffID):[]; pdata.retAll={}; if(rcR) rows(gdR).forEach(r=>{ if(r[rcR]&&hist[r.StaffID]&&hist[r.StaffID].length) pdata.retAll[r.StaffID]=Math.min(...hist[r.StaffID].map(x=>x.f)); }); }catch(e){ pdata.ret=[]; pdata.retAll={}; }
     diag.push("Dane kierowców: "+Object.keys(hist).length+" kierowców, numery: "+Object.keys(num).length+", rundy: F1 "+((rd[1]||[]).length)+" · F2 "+((rd[2]||[]).length)+" · F3 "+((rd[3]||[]).length));
   }catch(e){ diag.push("! Dane kierowców: "+e.message); }
   const date=excelDay(day)||(day!=null?("dzień "+day):"—");
@@ -3730,6 +3739,9 @@ champ:XPL(["To oficjalne. Dokonał tego: {full} zdobywa mistrzostwo świata {y}!
 champT:XPL(["Historyczny dzień. {T} z tytułem konstruktorów {y}. 🔥","To oficjalne. Sezon {y}: konstruktorzy mistrzowie to {T}. 🥇","{T} mistrzem konstruktorów w sezonie {y}. 🏆","Stało się! {T} wygrywa klasyfikację konstruktorów w sezonie {y}. 🏆","Mamy to! {T} zdobywa Puchar Konstruktorów {y}! 🏆","Stało się! Tytuł konstruktorów {y} dla {T}!","Stało się! {T} mistrzem konstruktorów w sezonie {y}. 🥇","To oficjalne. {T} wygrywa klasyfikację konstruktorów w sezonie {y}. 🔥","To oficjalne. W sezonie {y} najlepszy zespół to {T}. 🔥","To oficjalne. Sezon {y}: konstruktorzy mistrzowie to {T}. 🏆","Stało się! W sezonie {y} najlepszy zespół to {T}. 🔥","W sezonie {y} najlepszy zespół to {T}.","Mamy to! Tytuł konstruktorów {y} dla {T}! 🔥","Koniec sezonu. {T} mistrzem konstruktorów {y}! 🏆 🔥","Stało się! Sezon {y}: konstruktorzy mistrzowie to {T}.","Historyczny dzień. Tytuł konstruktorów {y} dla {T}! 🥇","Historyczny dzień. W sezonie {y} najlepszy zespół to {T}. 🥇","Historyczny dzień. {T} z tytułem konstruktorów {y}. 🏆","To oficjalne. {T} z tytułem konstruktorów {y}. 🏆","{T} mistrzem konstruktorów w sezonie {y}.","Historyczny dzień. Sezon {y}: konstruktorzy mistrzowie to {T}. 🏆","Historyczny dzień. {T} na szczycie: mistrzostwo konstruktorów {y}. 🥇","Historyczny dzień. Sezon {y}: konstruktorzy mistrzowie to {T}. 🔥","Stało się! Mistrzowie konstruktorów {y}: {T}! 🥇","Mamy to! {T} wygrywa klasyfikację konstruktorów w sezonie {y}. 🏆","{T} na szczycie: mistrzostwo konstruktorów {y}. 🏆","To oficjalne. Mistrzowie konstruktorów {y}: {T}! 🥇","To oficjalne. Sezon {y}: konstruktorzy mistrzowie to {T}.","Historyczny dzień. {T} wygrywa klasyfikację konstruktorów w sezonie {y}. 🏆","Historyczny dzień. Mistrzowie konstruktorów {y}: {T}! 🥇","Stało się! {T} z tytułem konstruktorów {y}. 🔥","To oficjalne. Tytuł konstruktorów {y} dla {T}!","Historyczny dzień. {T} na szczycie: mistrzostwo konstruktorów {y}.","Historyczny dzień. {T} mistrzem konstruktorów w sezonie {y}. 🔥","Tytuł konstruktorów {y} dla {T}!","Stało się! Mistrzowie konstruktorów {y}: {T}! 🔥","Stało się! {T} mistrzem konstruktorów w sezonie {y}.","{T} mistrzem konstruktorów {y}! 🏆 🥇","Mamy to! {T} na szczycie: mistrzostwo konstruktorów {y}.","Historyczny dzień. W sezonie {y} najlepszy zespół to {T}. 🔥","Sezon {y}: konstruktorzy mistrzowie to {T}. 🔥","Mamy to! {T} wygrywa klasyfikację konstruktorów w sezonie {y}.","{T} mistrzem konstruktorów w sezonie {y}. 🥇","Koniec sezonu. {T} z tytułem konstruktorów {y}. 🏆","Stało się! {T} mistrzem konstruktorów {y}! 🏆 🔥","To oficjalne. W sezonie {y} najlepszy zespół to {T}. 🥇","Mamy to! {T} z tytułem konstruktorów {y}.","Mamy to! {T} mistrzem konstruktorów {y}! 🏆 🔥","Historyczny dzień. Mistrzowie konstruktorów {y}: {T}! 🔥","Koniec sezonu. {T} na szczycie: mistrzostwo konstruktorów {y}.","Koniec sezonu. {T} na szczycie: mistrzostwo konstruktorów {y}. 🏆","Koniec sezonu. Mistrzowie konstruktorów {y}: {T}! 🥇","Stało się! {T} wygrywa klasyfikację konstruktorów w sezonie {y}. 🔥","Stało się! Mistrzowie konstruktorów {y}: {T}! 🏆","Historyczny dzień. {T} zdobywa Puchar Konstruktorów {y}!","Mamy to! {T} zdobywa Puchar Konstruktorów {y}! 🥇","Stało się! {T} z tytułem konstruktorów {y}. 🏆","To oficjalne. Mistrzowie konstruktorów {y}: {T}! 🔥","Mamy to! {T} na szczycie: mistrzostwo konstruktorów {y}. 🥇","Tytuł konstruktorów {y} dla {T}! 🔥","{T} zdobywa Puchar Konstruktorów {y}! 🔥","To oficjalne. Mistrzowie konstruktorów {y}: {T}!","Mamy to! {T} mistrzem konstruktorów {y}! 🏆 🏆","Koniec sezonu. Tytuł konstruktorów {y} dla {T}!","W sezonie {y} najlepszy zespół to {T}. 🔥","Stało się! {T} zdobywa Puchar Konstruktorów {y}! 🏆","To oficjalne. {T} zdobywa Puchar Konstruktorów {y}! 🏆","To oficjalne. Sezon {y}: konstruktorzy mistrzowie to {T}. 🔥","Historyczny dzień. {T} mistrzem konstruktorów {y}! 🏆 🔥","Koniec sezonu. {T} z tytułem konstruktorów {y}. 🔥","Historyczny dzień. Tytuł konstruktorów {y} dla {T}! 🔥","Koniec sezonu. {T} wygrywa klasyfikację konstruktorów w sezonie {y}.","Mamy to! W sezonie {y} najlepszy zespół to {T}. 🥇","To oficjalne. {T} z tytułem konstruktorów {y}. 🥇","Historyczny dzień. {T} wygrywa klasyfikację konstruktorów w sezonie {y}.","Koniec sezonu. {T} wygrywa klasyfikację konstruktorów w sezonie {y}. 🔥","To oficjalne. {T} na szczycie: mistrzostwo konstruktorów {y}.","Historyczny dzień. {T} na szczycie: mistrzostwo konstruktorów {y}. 🏆","Koniec sezonu. {T} na szczycie: mistrzostwo konstruktorów {y}. 🔥","Koniec sezonu. {T} mistrzem konstruktorów w sezonie {y}.","Stało się! {T} mistrzem konstruktorów w sezonie {y}. 🔥","Historyczny dzień. {T} mistrzem konstruktorów {y}! 🏆","To oficjalne. {T} mistrzem konstruktorów {y}! 🏆 🏆","Koniec sezonu. {T} mistrzem konstruktorów {y}! 🏆 🏆","To oficjalne. {T} mistrzem konstruktorów w sezonie {y}. 🏆","Koniec sezonu. Sezon {y}: konstruktorzy mistrzowie to {T}. 🥇","Mamy to! {T} mistrzem konstruktorów w sezonie {y}. 🏆","Historyczny dzień. W sezonie {y} najlepszy zespół to {T}. 🏆","Koniec sezonu. {T} zdobywa Puchar Konstruktorów {y}! 🔥","Historyczny dzień. {T} mistrzem konstruktorów w sezonie {y}. 🥇","{T} z tytułem konstruktorów {y}.","{T} z tytułem konstruktorów {y}. 🔥","Mistrzowie konstruktorów {y}: {T}! 🏆","{T} na szczycie: mistrzostwo konstruktorów {y}. 🔥","To oficjalne. {T} wygrywa klasyfikację konstruktorów w sezonie {y}. 🏆","Mamy to! Mistrzowie konstruktorów {y}: {T}! 🥇","{T} na szczycie: mistrzostwo konstruktorów {y}. 🥇","Mamy to! {T} mistrzem konstruktorów w sezonie {y}.","Historyczny dzień. Tytuł konstruktorów {y} dla {T}! 🏆","Koniec sezonu. {T} z tytułem konstruktorów {y}. 🥇"], [" Sezon {y} zapisze się w historii zespołu."," To był sezon {y}, który zapamiętamy."," Za tym stoi mnóstwo nieprzespanych nocy."," Radość z tego jest nie do opisania."," Najlepsze uczucie na świecie."," Niech to trwa jak najdłużej."," Zero słów, same emocje."," Brawa dla inżynierów i mechaników."," Ten wynik ma wielu autorów."," Każdy uścisk dłoni w garażu się liczy."," Zasłużone, w stu procentach."," Wszyscy w garażu zgodnie: było warto."," Duże dzięki dla inżynierów."," Doceniamy każdego, kto dołożył cegiełkę."," Cieszymy się jak dzieci."," Taki wynik smakuje najlepiej."," Cała ekipa ma dziś powód do uśmiechu."," Jesteśmy wdzięczni za każdy moment tego weekendu."," Radość na pełny gaz."," To wasza zasługa, ludzie z fabryki."," Dziękujemy każdemu, kto przy tym był."," Dzięki za cierpliwość i wiarę."," Kibice, to także wasz sukces."," Ekipa, jesteście kozacy 💪"," Cała ekipa na jednym oddechu."," Niczego nie żałujemy, super weekend."," Zasłużony dzień chwały."," Kto jeszcze nie płacze ze szczęścia?"," Wracamy do domu z uśmiechem."," Wielkie dzięki dla wszystkich w garażu."," Niech ta radość trwa choć do poniedziałku."," Tak smakuje pewność, że robimy to dobrze."," Wielkie rzeczy zaczynają się od małych kroków."," Mamy ochotę krzyczeć na całe gardło!"," Dzięki, ekipo! 🙌"," Ciężko oddać słowami, co czujemy."," Humory w garażu na maksa 😄"," Teraz świętujemy, jutro wracamy do pracy."," Ale to było dobre."," Jesteśmy pod wrażeniem własnej ekipy."," Powód do dumy dla całej fabryki."," Szacunek dla wszystkich za kulisami."," Mechanicy, jesteście najlepsi!"," Wiwat, ekipo! 🎉"," Wiedzieliśmy, że potrafimy."," To wszystko dzięki wam."," Zwycięska energia zostaje z nami."," Taki weekend zostaje w pamięci."," Garaż dziś wyje z radości."," Niech każdy w garażu dziś odpocznie."," Dziękujemy, że jesteście z nami."," Ostatnie okrążenia dały w kość, ale wyszło."," To nie przypadek, to efekt miesięcy pracy."," Niedziela jak z bajki."," Spełnione marzenie i prawdziwa radość."," Mamy to, wspólnie."," Dla takich dni to wszystko robimy."," Fabryka dziś nie pójdzie spać."," Wiara w ludzi popłaca."," Takie chwile dają siłę na kolejne tygodnie."," Praca zespołowa w najlepszym wydaniu."," Piękna niedziela dla całego zespołu."," Czapki z głów przed całą ekipą."," Jak ten czas leci, a jak to smakuje."," Super robota, gratulacje dla każdego."," Dziękujemy kibicom za doping."," Teraz chwila oddechu, potem dalej."," Żadne słowa tego nie oddadzą."," Budujemy dalej na tym fundamencie."," Ciężka praca się opłaciła."," Dumni z całej ekipy!"," Super, że mogliśmy to przeżyć razem."," Brawo za każdy detal."," Cieszymy się, ale głowa już przy kolejnych wyścigach."," Chapeau bas dla całej ekipy."," Najpiękniejsza nagroda za cały wysiłek."," Zasłużyliśmy i to my dziś świętujemy."," Tym razem wszystko się spięło."," Dziękujemy, że wierzycie od początku."," Szacun, szacun i jeszcze raz szacun."," Nie ma słów, są łzy radości."," Dziękujemy za każdą wiadomość z dopingiem."," Cieszymy się razem z wami!"," To był piękny dzień."," Dziękujemy za każde trzymane kciuki."," Wszystko, co dobre, dziś w jednym miejscu."," Szampan już się chłodzi 🍾"," Jeszcze raz, bo warto: dzięki!","","","","","","","","","","","",""])
 };
 const SIT=LANG==="en"?ENTX.SIT:SIT_PL, SITQ=LANG==="en"?ENTX.SITQ:SITQ_PL;
+/* Double retirement of a team's two cars: openers x closers (25 x 16 = 400 variants per language), picked by a hash of the race and team. */
+const DD_TX={pl:{o:["Czarny wyścig w {gp}: {L1} i {L2} nie widzą mety.","Podwójne DNF w {gp}. {L1} i {L2} kończą wyścig przed czasem.","To nie był nasz dzień. Oba bolidy zatrzymane w {gp}.","{L1} i {L2} nie dojeżdżają do mety w {gp}.","Dwa auta, dwa zakończone wyścigi. {gp} to dla nas koszmar.","Oba bolidy poza grą w {gp}: {L1} i {L2}.","Najgorszy możliwy scenariusz w {gp}: podwójne DNF.","Brutalny weekend. {L1} i {L2} wypadają z wyścigu w {gp}.","Zero punktów i zero ukończeń. {gp} nie poszedł po naszej myśli.","{gp}: {L1} wycofany, {L2} także. Podwójne DNF.","Dramat w garażu. Żadne z naszych aut nie ujrzało flagi w {gp}.","Podwójne wycofanie w {gp}. Szukamy odpowiedzi.","Dwa bolidy w garażu przed końcem wyścigu w {gp}.","{L1} i {L2} muszą wycofać się z wyścigu w {gp}.","Gorszego wyniku nie mogliśmy sobie wyobrazić. DNF dla {L1} i {L2} w {gp}.","Wieczór do zapomnienia. {gp} kończymy bez żadnego auta na mecie.","Oba auta zatrzymane w {gp}. {L1} i {L2} nie ukończyli wyścigu.","Niestety, w {gp} nie ukończyliśmy wyścigu żadnym autem.","{gp}: podwójne DNF, {L1} i {L2} muszą oglądać końcówkę z boksu.","Dwa DNF w jednym wyścigu. {gp} był bezlitosny.","Jedno po drugim: najpierw {L1}, potem {L2} wypada z wyścigu w {gp}.","Straciliśmy oba auta w {gp}. {L1} i {L2} bez mety.","To boli. {L1} i {L2} z DNF w {gp}.","W {gp} zabrakło nam wszystkiego, w tym mety dla obu aut.","Pechowy wyścig w {gp}: {L1} i {L2} poza stawką."],c:["Musimy zrozumieć, co się stało.","Przeanalizujemy dane i wrócimy mocniejsi.","Dziękujemy kibicom za wsparcie.","Następny wyścig, nowy start.","Mechanicy już pracują nad odpowiedziami.","To część tego sportu, ale to boli.","Wnioski wyciągniemy jeszcze dziś.","Głowy do góry, jedziemy dalej.","Kibice zasługują na więcej, i damy im więcej.","Zbieramy siły na kolejny weekend.","Zero wymówek, tylko praca.","Wrócimy.","Wiemy, nad czym pracować.","Wielkie dzięki ekipie, która nie przestaje walczyć.","Czas na szczerą odprawę w garażu.","Pech czy błąd? Dowiemy się."]},
+en:{o:["A dark day in {gp}: {L1} and {L2} both fail to finish.","Double DNF in {gp}. {L1} and {L2} both out before the flag.","Not our day. Both cars stopped in {gp}.","{L1} and {L2} don't see the chequered flag in {gp}.","Two cars, two retirements. {gp} was a nightmare.","Both cars out in {gp}: {L1} and {L2}.","The worst possible scenario in {gp}: a double DNF.","A brutal weekend. {L1} and {L2} both drop out in {gp}.","No points and no finishers. {gp} didn't go our way.","{gp}: {L1} out, {L2} out too. Double DNF.","Heartbreak in the garage. Neither car saw the flag in {gp}.","A double retirement in {gp}. We're looking for answers.","Both cars back in the garage before the end in {gp}.","{L1} and {L2} are forced to retire in {gp}.","We couldn't have imagined a worse result. DNF for {L1} and {L2} in {gp}.","A night to forget. We leave {gp} without a car at the finish.","Both cars stopped in {gp}. {L1} and {L2} did not finish.","Sadly, neither car made it to the end in {gp}.","{gp}: double DNF, {L1} and {L2} watch the finish from the garage.","Two DNFs in one race. {gp} was merciless.","One after the other: first {L1}, then {L2} drops out in {gp}.","We lost both cars in {gp}. {L1} and {L2} without a finish.","That hurts. DNF for {L1} and {L2} in {gp}.","We lacked everything in {gp}, including a finish for both cars.","An unlucky race in {gp}: {L1} and {L2} out."],c:["We need to understand what happened.","We'll analyse the data and come back stronger.","Thank you to the fans for the support.","Next race, fresh start.","The mechanics are already working on answers.","It's part of this sport, but it hurts.","We'll draw our conclusions today.","Heads up, we keep going.","The fans deserve more, and we'll give them more.","We regroup for the next weekend.","No excuses, just work.","We'll be back.","We know what to work on.","Big thanks to a crew that never stops fighting.","Time for an honest debrief in the garage.","Bad luck or a mistake? We'll find out."]}};
 const TX=LANG==="en"?Object.fromEntries(Object.entries(ENTX.TX).map(([k,v])=>[k,XPL(v.o,v.c,v.ph)])):TX_PL;
 let _PH="mid";
 const phaseOf=(rd,tot)=>{ if(!rd) return "pre"; if(!tot) return "mid"; const q=rd/tot; return q>=1?"off":q<=.25?"early":q<.75?"mid":"late"; };
@@ -4000,17 +4012,19 @@ function cardsAt(s,ctx,D,out){
       const mv=moveCtx(s,best.driver), mvT=mv&&best.pos<=10&&hsh(key+"mv")%3?sitT(mv,key+"mv",t):"";
       /* słaby zespół kończący na końcu stawki to nie temat — pomijamy */
       if(sit==="norm"&&E&&E.expRank>=E.n-1&&best.pos>10&&!ds.some(x=>x.dnf)&&!mvT) return;
+      const dbl=ds.length>1&&ds.every(x=>x.dnf);
       let tx, card;
       if(best.pos===1&&!best.dnf){ tx=pickT(TX.win,key,v,sit==="norm"?undefined:sit); card={k:"win",team:t,driver:best.driver,gp,round:rd,l1:gp.toUpperCase(),l2:"RUNDA "+rd}; }
       else { card={k:"team",team:t,gp,round:rd,rows};
-        if(sit==="sens"&&best.pos<=3&&!best.dnf){ tx=pickT(TX.sens,key,v,sit); }
+        if(dbl){ const DX=DD_TX[LANG==="en"?"en":"pl"], pk2=(a,k)=>a[hsh(k)%a.length]; tx=pk2(DX.o,key+"dd1").replace(/\{gp\}/g,gp).replace("{L1}",lastName(ds[0].driver)).replace("{L2}",lastName(ds[1].driver))+" "+pk2(DX.c,key+"dd2"); }
+        else if(sit==="sens"&&best.pos<=3&&!best.dnf){ tx=pickT(TX.sens,key,v,sit); }
         else if((sit==="sens"||sit==="plus")&&best.pos<=10&&!best.dnf){ tx=best.pos<=3?pickT(TX.pod,key,v,"plus"):pickT(TX.good,key,v,"good"); }
         else if(sit==="flop"||sit==="minus"){ tx=pickT(TX.flop,key,v,sit); }
         else tx=best.pos<=3&&!best.dnf?pickT(TX.pod,key,v):best.pos<=10&&!best.dnf?pickT(TX.pts,key,v):pickT(TX.low,key,v);
         if(sit==="norm"&&ds.length>1&&ds.every(x=>x.pos<=10&&!x.dnf)&&hsh(key+"b")%2) tx+=pickT(TX.both,key+"b",null,null); }
       tx+=mvT;
       if(chK){ if(chK&1) tx+=" "+pickT(CLX.tg.d,key+"chd",{L:lastName(chD.name),y:yw},null); if(chK&2) tx+=" "+pickT(CLX.tg.t,key+"cht",{T:t,y:yw},null); }
-      const dn=ds.filter(x=>x.dnf); if(dn.length&&!(best.pos===1)&&hsh(key+"d")%3) tx+=pickT(TX.dnf,key+"d",{X:lastName(dn[0].driver)},null);
+      const dn=ds.filter(x=>x.dnf); if(dn.length&&!dbl&&!(best.pos===1)&&hsh(key+"d")%3) tx+=pickT(TX.dnf,key+"d",{X:lastName(dn[0].driver)},null);
       if(r.fastest&&ds.some(x=>x.driver===r.fastest)&&best.pos>1&&hsh(key+"f")%2) tx+=pickT(TX.fl,key+"f",{F:lastName(r.fastest)},null);
       out.push(mk(op.h,op.n,"official",t,`${tx} #F1 ${tag}`,card,"t"+nk(t)+rd,Math.round(op.fol/160),tm(rI,18,5+ti*3))); });
     try{ radioPosts(s,r,res,gp,tag,rd,rI,mk,tm,out,CLwk[rd]); }catch(er){ log("error","cards","radio: "+er.message,er); }
@@ -4121,7 +4135,9 @@ function eventCards(s,D,out,cap){
         out.push(mk(op.h,op.n,"official",team,tt,{k:"ret",team,driver:full,l1:SXL("Starty ","Starts ")+sum(a,"st")+" · "+SXL("Zw. ","Wins ")+sum(a,"w")+(ttl(a)?" · "+SXL("Tytuły ","Titles ")+ttl(a):""),l2:team.toUpperCase()+" · "+yrs(a)},"ret"+nk(team)+id,Math.round(op.fol/90),T0+(20+5*j)*MIN)); }); }); } }catch(e){ log("error","cards","koniec kariery: "+e.message,e); }
   // transfery i przedłużenia kontraktów
   const c0={}; (s.contracts||[]).filter(c=>c.typ===0).forEach(c=>c0[c.k]=c);
-  const evs=[]; (s.contracts||[]).filter(c=>c.typ===3).forEach(c=>{ const key="c:"+c.k+"|"+c.team+"|"+c.do; if(D[key]) return; D[key]=1; const o=c0[c.k]; evs.push({c,o,kind:o?(!sameTeam(o.team,c.team)?"transfer":"ext"):"sign",T:trAt(s,key,cap)}); });
+  /* Live transfers: up to 3 contracts that show up in a later save than the first processed one are posted at once (on the save's date); the rest, and everything already present in the first save, use the simulated transfer windows */
+  const seenC=!!D._trinit||Object.keys(D).some(k=>k.indexOf("c:")===0), liveT=seenC, T0l=Math.min(gAt(s.date,12,0)||cap,cap); let lj=0;
+  const evs=[]; (s.contracts||[]).filter(c=>c.typ===3).forEach(c=>{ const key="c:"+c.k+"|"+c.team+"|"+c.do; if(D[key]) return; D[key]=1; const o=c0[c.k]; evs.push({c,o,kind:o?(!sameTeam(o.team,c.team)?"transfer":"ext"):"sign",T:(liveT&&lj<3)?Math.min(T0l+(lj++)*25*MIN,cap):trAt(s,key,cap)}); }); if((s.contracts||[]).length) D._trinit=1;
   evs.sort((a,b)=>a.T-b.T).forEach(e=>{ const c=e.c, op=offTeamProf(c.team), v={full:c.k,y:ns,u:c.do,team:c.team,from:e.o?e.o.team:""};
     if(e.kind==="ext") out.push(mk(SER_OFF.f1.h,SER_OFF.f1.n,"official","","BREAKING | "+pickT(TX.exF1,"f1e"+c.k,v)+" #F1 "+HT_TR,{k:"mv",team:c.team,from:"",ext:1,driver:c.k,lab:"PRZEDŁUŻENIE KONTRAKTU",l1:"ZOSTAJE NA SEZON "+ns,l2:"KONTRAKT DO "+c.do},"f1e"+nk(c.k),52000,e.T+10*MIN));
     if(op){ if(e.kind==="ext") out.push(mk(op.h,op.n,"official",c.team,pickT(TX.ext,"e"+c.k,v)+" #F1",{k:"ext",team:c.team,driver:c.k,l1:"KONTRAKT DO "+c.do,l2:c.team.toUpperCase()},"ext"+nk(c.k),Math.round(op.fol/110),e.T));
@@ -4542,13 +4558,21 @@ $("cBody").addEventListener("click",e=>{ if(e.target.closest("a,button,[data-drv
 $("cBody").addEventListener("keydown",e=>{ if(e.key!=="Enter"&&e.key!==" ") return; const t=e.target.closest&&e.target.closest("[data-cround]"); if(t&&e.target===t){ e.preventDefault(); calOpenRound(+t.dataset.cround); } });
 
 /* ---------- zakładka Zespół ---------- */
-const ACAD={alpine:"Akademia Alpine",astonmartin:"Akademia Kierowców Aston Martin",audi:"Program Rozwoju Kierowców Audi",ferrari:"Akademia Kierowców Ferrari",mclaren:"Program Rozwoju Kierowców McLaren",mercedes:"Juniorski Zespół Mercedesa",redbull:"Juniorski Zespół Red Bulla",williams:"Akademia Kierowców Williams",haas:"Program Młodych Kierowców Haas-TGR",cadillac:"Akademia Kierowców GM Motorsport"};
-const acadKey=t=>{ const k=teamKey(t); return k==="racingbulls"?"redbull":(k||String(t)); };
+const ACAD_BASE={alpine:"Akademia Alpine",astonmartin:"Akademia Kierowców Aston Martin",audi:"Program Rozwoju Kierowców Audi",ferrari:"Akademia Kierowców Ferrari",mclaren:"Program Rozwoju Kierowców McLaren",mercedes:"Juniorski Zespół Mercedesa",redbull:"Juniorski Zespół Red Bulla",williams:"Akademia Kierowców Williams",haas:"Program Młodych Kierowców Haas-TGR",cadillac:"Akademia Kierowców GM Motorsport"};
+/** Returns the user's academy settings: custom academy names and team-to-academy links. */
+function acadCfg(){ let a=null; try{ a=settings&&settings.acad; }catch(_){} return {names:(a&&a.names)||{},link:(a&&a.link)||{}}; }
+/** Default academy group of a team key: Racing Bulls shares the Red Bull academy. */
+const acadDef=k=>k==="racingbulls"?"redbull":k;
+/** Academy names: user overrides first, then the built-in names; a team detached into its own academy gets "Akademia <team>". */
+const ACAD=new Proxy(ACAD_BASE,{get(t,k){ if(typeof k!=="string") return t[k]; const c=acadCfg(); if(c.names[k]) return c.names[k]; if(t[k]) return t[k]; if(Object.values(c.link).includes(k)){ let n=k; try{ n=identAt(k,curSeason()).name||k; }catch(_){} return "Akademia "+n; } return undefined; }});
+/** Academy key of a team: the user's link when set, otherwise the default grouping. */
+const acadKey=t=>{ const k=teamKey(t); if(!k) return String(t); const l=acadCfg().link[k]; return l!==undefined&&l!==""?l:acadDef(k); };
 const acadName=t=>ACAD[acadKey(t)]||("Akademia "+t);
 const acadLogo=(t,sz)=>tLogo(acadKey(t)==="redbull"?"Red Bull Racing":t,sz);
 /** Lists the members of an academy with their series and status. */
 function acadMembers(s,key){ const out=[],seen=new Set(); (s.squads||[]).forEach(q=>{ if(acadKey(q.team)!==key) return; q.members.forEach(m=>{ if(m.role==="akademia"&&!seen.has(m.id)){ seen.add(m.id); out.push(m); } }); }); return out; }
-const isRes=m=>m.role==="rezerwowy"||(m.role==="akademia"&&(m.pos===3||m.pos===4));
+/* reserve = a driver older than 22 outside the junior series; an academy driver (up to 22, or racing in F2/F3) is never a reserve, whatever the position number in the squad */
+const isRes=m=>m.role==="rezerwowy";
 
 
 const INK_L="#10131a";
@@ -4616,22 +4640,36 @@ function acadHistory(s){ if(_ahs===s&&_ah) return _ah; const P=s.pdata, cur=P.se
     const firstF1=hsF1.length?Math.min(...hsF1):(()=>{ const a=cs.filter(cF1).map(c=>c.a); return a.length?Math.min(...a):null; })();
     const f1row=y=>hs.find(x=>x.f===1&&x.s===y)||null; const f1team=y=>{ const r=f1row(y); if(r) return r.t; if(hsF1.length&&y<cur) return null; const c=cs.find(c=>cF1(c)&&c.a<=y&&(c.b==null||y<=c.b)); return c?c.t:null; };
     let key=null; if(isAc) key=acadKey(mm.team); else if(firstF1!=null) key=acadKey(f1team(firstF1)||"");
-    if(!key||!ACAD[key]) return;
-    const jy=hs.filter(x=>x.f>1).map(x=>x.s); const y0=jy.length?Math.min(...jy):(isAc?cur:null); if(y0==null) return;
+    /* Academy of a former academy driver: the team whose non-race (academy/reserve) contract covered that year, so a driver who left Ferrari's academy for a Haas race seat stays in Ferrari's history; the promotion team is only the fallback */
+    const acRow=y=>cs.filter(c=>c.f===1&&c.a!=null&&c.a<=y&&(c.b==null||y<=c.b)&&!cF1(c)).sort((a,b)=>b.a-a.a)[0]||null;
+    /* with contract data present, a year counts as academy only when an academy/reserve contract covers it (history before the first data year is assumed to follow the earliest contract, which the game clamps to its start); the promotion team is the fallback only when the save has no contract history at all */
+    const hasC=Object.keys(P.careers||{}).length>0, ac0=cs.filter(c=>c.f===1&&c.a!=null&&!cF1(c)&&ACAD[acadKey(c.t)]).sort((a,b)=>a.a-b.a)[0];
+    if(P._cmin==null){ let m=1e9; Object.values(P.careers||{}).forEach(a=>a.forEach(c=>{ if(c.a!=null&&c.a<m) m=c.a; })); P._cmin=m; }
+    const since=isAc?mm.m.since:null;
+    const keyAt=y=>{ if(isAc){ const r0=hasC?acRow(y):null, k0=r0?acadKey(r0.t):null; if(k0&&ACAD[k0]) return k0; return (since==null||y>=since)?key:null; } if(!hasC) return key; const r=acRow(y), k=r?acadKey(r.t):null; if(k&&ACAD[k]) return k; if(ac0&&ac0.a===P._cmin&&y<ac0.a) return acadKey(ac0.t); return null; };
+    if((!key||!ACAD[key])&&!cs.some(c=>c.f===1&&!cF1(c)&&ACAD[acadKey(c.t)])) return;
+    const jy=hs.filter(x=>x.f>1).map(x=>x.s); const acS=(hasC&&ac0)?ac0.a:(isAc&&since!=null?since:null);
+    /* the history starts with the first academy year, even when the driver had no junior starts yet */
+    const y0c=[...jy,...(acS!=null?[acS]:[])]; const y0=y0c.length?Math.min(...y0c):(isAc?cur:null); if(y0==null) return;
     const y1=isAc?cur:(firstF1!=null?Math.min(firstF1,cur):cur);
     const jrows=y=>hs.filter(x=>x.f>1&&x.s===y).sort((a,b)=>a.f-b.f);
+    let lastK=null,lastY=null;
     for(let y=y0;y<=y1;y++){ const jr=jrows(y), fr=f1row(y); if(!isAc&&firstF1!=null&&y>=firstF1) continue;
+      /* academy age limit: a driver older than 22 who does not race in a junior series that year is a reserve driver, not an academy driver */
+      { const ageY=P.ages&&P.ages[id]!=null?P.ages[id]-(cur-y):null; if(!jr.length&&ageY!=null&&ageY>22&&!(y===cur&&isAc)) continue; }
       let now=jr.length?jr.map(r=>`F${r.f} · ${r.t}${r.pos?" · P"+r.pos:""}${r.pts!=null?" · "+r.pts+" pkt":""}`).join(" + "):"Tylko w akademii, bez startów w seriach juniorskich";
       if(fr&&(y!==cur||!isAc)) now=jr.length?now+" + F1 · "+fr.t:"F1 · "+fr.t;
       let nd;
       if(y>=cur) nd={t:"Sezon w toku",c:""};
-      else { const nj=jrows(y+1), nf=f1row(y+1)||(f1team(y+1)?{t:f1team(y+1)}:null), inAc=y+1<=y1;
+      else { const nj=jrows(y+1), nf=f1row(y+1)||(f1team(y+1)?{t:f1team(y+1)}:null), inAc=y+1<=y1&&(()=>{ const k2=keyAt(y+1); return !!(k2&&ACAD[k2]); })();
         if(nf) nd={t:(y+1===firstF1?"Awans do F1 · ":"Kierowca wyścigowy · ")+nf.t,c:"up"};
         else if(nj.length) nd={t:nj.map(r=>`F${r.f} · ${r.t}`).join(" + ")+(inAc?" (nadal w akademii)":" (poza akademią)"),c:inAc?"":"mv"};
+        else if((()=>{ const a2=P.ages&&P.ages[id]!=null?P.ages[id]-(cur-(y+1)):null, r2=acRow(y+1); return a2!=null&&a2>22&&(r2||(isAc&&y+1<=cur)); })()){ const r2=acRow(y+1), tt=(r2&&r2.t)||(isAc&&mm.team)||""; nd={t:"Awans na rezerwowego"+(tt?" · "+tt:""),c:"up2"}; }
         else if(inAc) nd={t:"Pozostaje w akademii",c:""};
         else nd={t:"Odchodzi z akademii, brak startów",c:"dn"}; }
-      if(!out.has(key)) out.set(key,new Map()); const M=out.get(key); if(!M.has(y)) M.set(y,[]);
-      M.get(y).push({id,name,now,nd,lv:jr.length?jr[0].f:9,jr:jr.map(r=>({f:r.f,t:r.t,pos:r.pos,pts:r.pts})),f1:(fr&&(y!==cur||!isAc))?fr.t:null}); } });
+      const kY=keyAt(y); if(!kY||!ACAD[kY]) continue;
+      if(!out.has(kY)) out.set(kY,new Map()); const M=out.get(kY); if(!M.has(y)) M.set(y,[]);
+      M.get(y).push({id,name,now,nd,joined:y>(P._cmin==null?9999:P._cmin)&&!(lastK===kY&&lastY===y-1),lv:jr.length?jr[0].f:9,jr:jr.map(r=>({f:r.f,t:r.t,pos:r.pos,pts:r.pts})),f1:(fr&&(y!==cur||!isAc))?fr.t:null}); lastK=kY; lastY=y; } });
   _ah=out; _ahs=s; return out; }
 let aSel=null;
 /** Renders the Academies tab. */
@@ -4650,9 +4688,9 @@ function renderAcademy(){
     const all=new Map(); M.forEach(rs=>rs.forEach(r=>all.set(r.id,r))); const up=new Set(); M.forEach(rs=>rs.forEach(r=>{ if(r.nd.c==="up") up.add(r.id); }));
     const nowN=(M.get(s.pdata.season)||[]).length;
     const chips=keys.map(x=>{ const tt=teamsOf(x)[0]; return `<button class="ah-chip${x===k?" on":""}" data-ak="${x}" title="${esc(acadName(tt))}">${acadLogo(tt,22)}<span>${esc(x==="redbull"?"Red Bull":tt)}</span></button>`; }).join("");
-    const pill=nd=>`<span class="ah-o ${nd.c}">${nd.c==="up"?"▲":nd.c==="dn"?"✕":nd.c==="mv"?"↗":"→"} ${esc(nd.t)}</span>`;
+    const pill=nd=>`<span class="ah-o ${nd.c}">${nd.c==="up"||nd.c==="up2"?"▲":nd.c==="dn"?"✕":nd.c==="mv"?"↗":"→"} ${esc(nd.t)}</span>`;
     const card=r=>`<div class="ah-c"><div class="gav" style="background:${hueColor(r.name)};color:${inkFor(tcHexOf(hueColor(r.name)))}">${esc(initials(r.name))}</div><div class="ah-m"><b>${dLink(r.name,r.id)}</b>
-      <div class="ah-s">${r.jr.length?r.jr.map(j=>`<span class="ah-sr"><span class="gb f${j.f}">F${j.f}</span><i>${esc(j.t)}${j.pos?" · P"+j.pos:""}${j.pts!=null?" · "+j.pts+" pkt":""}</i></span>`).join(""):""}${r.f1?`<span class="gb ak">F1</span><i>${esc(r.f1)}</i>`:""}${!r.jr.length&&!r.f1?`<i>Tylko w akademii</i>`:""}</div>${pill(r.nd)}</div></div>`;
+      <div class="ah-s">${r.jr.length?r.jr.map(j=>`<span class="ah-sr"><span class="gb f${j.f}">F${j.f}</span><i>${esc(j.t)}${j.pos?" · P"+j.pos:""}${j.pts!=null?" · "+j.pts+" pkt":""}</i></span>`).join(""):""}${r.f1?`<span class="gb ak">F1</span><i>${esc(r.f1)}</i>`:""}${!r.jr.length&&!r.f1?`<i>Tylko w akademii</i>`:""}</div>${r.joined?`<span class="ah-o jn">Dołączył do akademii</span>`:""}${pill(r.nd)}</div></div>`;
     const tl=yrs.length?yrs.map(y=>`<div class="ah-y"><div class="ah-yh"><b>${y}</b><span>${M.get(y).length} ${M.get(y).length===1?"zawodnik":"zawodników"}</span></div><div class="ah-g">${M.get(y).sort((a,c)=>a.lv-c.lv||a.name.localeCompare(c.name,"pl")).map(card).join("")}</div></div>`).join(""):`<div class="hero-empty" style="padding:30px"><p style="margin:0">Brak danych historycznych.</p></div>`;
     $("aTitle").textContent="Akademie · historia"; $("aSub").textContent="Sezon po sezonie: gdzie jeździł każdy zawodnik i co stało się z nim potem";
     body.innerHTML=`<div class="ah-chips">${chips}</div>
@@ -4802,12 +4840,13 @@ function engOf(t){ const s=state.snapshot,e=s&&s.engines&&s.engines.find(x=>x.te
 function renderDriver(){ const s=state.snapshot, id=dv.id; if(!s||!s.pdata||id==null) return; const P=s.pdata;
   const forms=dvForms(s,id); if(!forms.includes(dv.f)) dv.f=forms[0]||1; const f=dv.f;
   const sm=sqMem(s,id), name=P.names[id]||(sm&&sm.name)||("#"+id), num=P.num[id], age=(P.ages&&P.ages[id]!=null)?P.ages[id]:(sm&&sm.age), cur=P.season, noData=!forms.length;
+  const retF=(P.retAll||{})[id], retTx=retF?SXL("Zakończył karierę w F1","Retired from F1"):null;
   const tl=dvTimeline(s,id), ent=tl.filter(x=>x.y===cur).sort((a,b)=>fOf(a)-fOf(b)), e0=ent.find(x=>x.kind==="race"||x.kind==="jun")||ent[0]||{kind:"none"};
   let team=dvTeamNow(s,id,f), carTeam=team, who="";
   if(e0.kind==="race"||e0.kind==="jun"){ who=`${tLogo(team,22)}<b style="color:var(--hi)">${esc(team||"—")}</b><span>· ${e0.kind==="race"?"Kierowca wyścigowy":"Kierowca F"+f}</span>${e0.acad?`<span>·</span>${acadH(e0.acad)}`:""}`; if(e0.kind==="jun"&&e0.acad) carTeam=e0.acad; }
   else if(e0.kind==="res"){ team=e0.team; carTeam=team; who=`${tLogo(team,22)}<b style="color:var(--hi)">${esc(team)}</b><span>· Kierowca rezerwowy</span>`; }
   else if(e0.kind==="acad"){ team=e0.team; carTeam=team; who=acadH(team); }
-  else { team=""; carTeam=""; who=`<b style="color:var(--hi)">Bez zespołu</b>`; }
+  else { team=""; carTeam=""; who=`<b style="color:var(--hi)">${retTx?esc(retTx):"Bez zespołu"}</b>`; }
   const col=teamColor(carTeam||team)||teamColor(team)||hueColor(name), col2=teamColor2(carTeam||team)||"#14161c";
   const hs=(P.hist[id]||[]).filter(x=>x.f===f), rows=((P.rr&&P.rr[f])||{})[id]||[];
   const stand=dvListFor(s,f).find(d=>d.id===id);
@@ -4831,7 +4870,7 @@ function renderDriver(){ const s=state.snapshot, id=dv.id; if(!s||!s.pdata||id==
   const seasonRows=tl.slice().reverse().sort((a,b)=>(b.y-a.y)||(fOf(a)-fOf(b))).map(t=>{
     if(t.row){ const x=t.row, role=x.f===1?"Kierowca wyścigowy":"Kierowca F"+x.f;
       return `<tr><td>${x.s}</td><td class="c">${x.f===1?"F1":"F"+x.f}</td><td>${tLogo(x.t,20)} ${esc(x.t)}</td><td>${role}${t.acad?`<div style="margin-top:3px;font-size:11.5px">${acadH(t.acad)}</div>`:""}</td><td class="c">${x.pos?pchip(x.pos,false):"—"}</td><td class="c">${x.pts}</td><td class="c">${x.w}</td><td class="c">${x.p}</td><td class="c">${x.po}</td><td class="c">${x.st}</td></tr>`; }
-    if(t.kind==="none") return `<tr style="opacity:.75"><td>${t.y}</td>${dash}<td style="font-style:italic;color:var(--mute)">Bez zespołu</td><td></td>${dash}${dash}${dash}${dash}${dash}${dash}</tr>`;
+    if(t.kind==="none") return `<tr style="opacity:.75"><td>${t.y}</td>${dash}<td style="font-style:italic;color:var(--mute)">${retTx&&t.y===cur?esc(retTx):"Bez zespołu"}</td><td></td>${dash}${dash}${dash}${dash}${dash}${dash}</tr>`;
     const acd=t.kind==="acad";
     return `<tr><td>${t.y}</td>${dash}<td>${acd?acadH(t.team):`${tLogo(t.team,20)} ${esc(t.team)}`}</td><td>${acd?(t.dual?"Akademia · kierowca rezerwowy":"Akademia"):"Kierowca rezerwowy"}</td>${dash}${dash}${dash}${dash}${dash}${dash}</tr>`; }).join("");
   const fTabs=forms.length>1?`<div class="dv-seg" data-dvf>${forms.map(k=>`<button data-df="${k}" class="${k===f?"on":""}">${FNAME[k]}</button>`).join("")}</div>`:"";
@@ -5124,12 +5163,16 @@ function stLine(S,top){
   return `<div class="stw wide"><h4>${ttl}${sw}</h4><svg viewBox="0 0 ${W} ${H}" class="stsvg" role="img" aria-label="${pos?(en?"Championship position chart":"Wykres pozycji w mistrzostwach"):"Wykres narastających punktów"}">${grid}${xl}${lines}${hv}</svg><div class="stleg">${leg}</div></div>`;
 }
 /** Renders the results heat-map. */
-function stHeat(S,list){
+function stHeat(S,list,title){
   const rs=S.rounds; if(!rs.length||!list.length) return "";
-  const cell=x=>{ if(!x||x.p==null) return `<td class="hm0">·</td>`; if(x.dnf) return `<td class="hmx" title="DNF">DNF</td>`; const c=x.p===1?"hm1":x.p<=3?"hm3":x.p<=10?"hmp":"hmn"; return `<td class="${c}" title="Start: ${x.q!=null?"P"+x.q:"–"}">${x.p}</td>`; };
-  const head=`<tr><th></th>${rs.map(r=>`<th title="${esc(r.name||"")}">${r.r}</th>`).join("")}</tr>`;
-  const body=list.map(o=>{ const col=teamColor(o.team)||hueColor(o.name); return `<tr><th class="hmn"><span class="hmd" style="background:${col}"></span>${dLink(o.name,o.id)}</th>${rs.map(r=>cell(o.rows.find(x=>x.r===r.r))).join("")}</tr>`; }).join("");
-  return `<div class="stw wide"><h4>Mapa wyników — pozycja na mecie w każdej rundzie</h4><div class="hmwrap"><table class="hm">${head}${body}</table></div><div class="stleg"><span class="stlg"><i class="hm1"></i>wygrana</span><span class="stlg"><i class="hm3"></i>podium</span><span class="stlg"><i class="hmp"></i>punkty</span><span class="stlg"><i class="hmn"></i>poza punktami</span><span class="stlg"><i class="hmx"></i>DNF</span></div></div>`;
+  const spR=new Set(); list.forEach(o=>o.rows.forEach(x=>{ if(x.s!=null) spR.add(x.r); }));
+  const cols=[]; rs.forEach(r=>{ if(spR.has(r.r)) cols.push({r,k:"sp"}); cols.push({r,k:"race"}); });
+  const cal=(state.snapshot&&state.snapshot.calendar)||[];
+  const flag=r=>{ const c=cal.find(x=>x.round===r.r&&stSeries===1)||{name:r.name}; try{ return calFlag(c)||""; }catch(_){ return ""; } };
+  const cell=(x,k)=>{ const p=k==="sp"?(x?x.s:null):(x?x.p:null), dnf=k==="sp"?(x&&x.sd):(x&&x.dnf), q=k==="sp"?null:(x?x.q:null); if(!x||p==null) return `<td class="hm0">·</td>`; if(dnf) return `<td class="hmx" title="DNF">DNF</td>`; const c=p===1?"hm1":p<=3?"hm3":p<=10?"hmp":"hmn"; return `<td class="${c}${k==="sp"?" hms":""}" title="${k==="sp"?SXL("Sprint","Sprint"):"Start: "+(q!=null?"P"+q:"–")}">${p}</td>`; };
+  const head=`<tr><th></th>${cols.map(c=>`<th class="hmh${c.k==="sp"?" hms":""}" title="${esc(c.r.name||"")}${c.k==="sp"?" · Sprint":""}"><span class="hmf">${flag(c.r)}</span><span>${c.r.r}${c.k==="sp"?`<sup>S</sup>`:""}</span></th>`).join("")}</tr>`;
+  const body=list.map(o=>{ const col=teamColor(o.team)||hueColor(o.name); return `<tr><th class="hmn"><span class="hmd" style="background:${col}"></span>${dLink(o.name,o.id)}</th>${cols.map(c=>cell(o.rows.find(x=>x.r===c.r.r),c.k)).join("")}</tr>`; }).join("");
+  return `<div class="stw wide"><h4>${title||SXL("Mapa wyników — pozycja na mecie w każdej rundzie","Results map — finishing position in every round")}</h4><div class="hmwrap"><table class="hm">${head}${body}</table></div><div class="stleg"><span class="stlg"><i class="hm1"></i>${SXL("wygrana","win")}</span><span class="stlg"><i class="hm3"></i>${SXL("podium","podium")}</span><span class="stlg"><i class="hmp"></i>${SXL("punkty","points")}</span><span class="stlg"><i class="hmn"></i>${SXL("poza punktami","no points")}</span><span class="stlg"><i class="hmx"></i>DNF</span>${spR.size?`<span class="stlg"><sup>S</sup>${SXL("= sprint (kolumna przed wyścigiem)","= sprint (column before the race)")}</span>`:""}</div></div>`;
 }
 /** Renders the Statistics tab. */
 /* F1 Drivers' Champions 1950-2022 (year|driver|team), source: public championship records; the save only covers 2023 onwards. */
@@ -5312,8 +5355,10 @@ function renderStats(){
     html=stHeat(S,byPts);   /* cała stawka serii (F1 ma 22, F2/F3 więcej) */
     const rc=stSort.rnd, rget={r:r=>r.r,name:r=>r.name||"",win:r=>r.res[0]?r.res[0].driver:"",pole:r=>r.pole||"",fast:r=>r.fast||""}[rc.k]||(r=>r.r);
     const RS=S.rounds.slice().sort(stCmp(rc.k==="r"?{k:rc.k,d:-rc.d}:rc,rget,1));
-    const rr=RS.map(r=>{ const w=r.res[0]; return `<tr><td class="l"><b>R${r.r}</b></td><td class="l">${esc(r.name||"")}</td><td class="l">${w?dLink(w.driver)+(w.team?`<small>${esc(w.team)}</small>`:""):""}</td><td class="l">${r.pole?dLink(r.pole):"–"}</td><td class="l">${r.fast?dLink(r.fast):"–"}</td></tr>`; }).join("");
-    html+=`<div class="stw wide" style="margin-top:14px"><h4>Wyniki rund w skrócie</h4><div class="hmwrap"><table class="stt"><tr>${stTh("rnd","r","Runda",rc,"l")}${stTh("rnd","name","Wyścig",rc,"l")}${stTh("rnd","win","Zwycięzca",rc,"l")}${stTh("rnd","pole","Pole",rc,"l")}${stTh("rnd","fast","Najszybsze okr.",rc,"l")}</tr>${rr}</table></div></div>`;
+    const spW={}; S.D.forEach(o=>o.rows.forEach(x=>{ if(x.s===1&&!x.sd) spW[x.r]=o; }));
+    const hasSp=Object.keys(spW).length>0;
+    const rr=RS.map(r=>{ const w=r.res[0], sw=spW[r.r]; return `<tr><td class="l"><b>R${r.r}</b></td><td class="l">${esc(r.name||"")}</td>${hasSp?`<td class="l">${sw?dLink(sw.name,sw.id)+(sw.team?`<small>${esc(sw.team)}</small>`:""):"–"}</td>`:""}<td class="l">${w?dLink(w.driver)+(w.team?`<small>${esc(w.team)}</small>`:""):""}</td><td class="l">${r.pole?dLink(r.pole):"–"}</td><td class="l">${r.fast?dLink(r.fast):"–"}</td></tr>`; }).join("");
+    html+=`<div class="stw wide" style="margin-top:14px"><h4>Wyniki rund w skrócie</h4><div class="hmwrap"><table class="stt"><tr>${stTh("rnd","r","Runda",rc,"l")}${stTh("rnd","name","Wyścig",rc,"l")}${hasSp?`<th class="l">${SXL("Zwycięzca sprintu","Sprint winner")}</th>`:""}${stTh("rnd","win",hasSp?SXL("Zwycięzca wyścigu","Race winner"):"Zwycięzca",rc,"l")}${stTh("rnd","pole","Pole",rc,"l")}${stTh("rnd","fast","Najszybsze okr.",rc,"l")}</tr>${rr}</table></div></div>`;
   }
   body.innerHTML=nav+html;
 }
@@ -5693,11 +5738,25 @@ function drawTeamEd(){ if(!ted) return; const sh=$("teamModal").querySelector(".
    <li><b>Nazwy z pliku gry</b> — potrzebne tylko wtedy, gdy plik .sav używa innej nazwy niż portal.</li>
    <li><b>Zalecenia dla grafik:</b> PNG, WebP lub SVG z przezroczystym tłem; auto z boku szerokie (ok. 760×300), z przodu ok. 420×300, logo kwadratowe, baner profilu ok. 1500×500. Obrazy są zmniejszane automatycznie.</li></ul></details>
   ${tabs}<div class="tce-list">${tcAllKeys("f1").map(tedRow).join("")}</div>
+  ${tedAcadHTML()}
   ${tedEngHTML()}
   <details class="tce-adv"><summary>Zaawansowane: reguły nazw z gry (nazwa w grze =&gt; nazwa na portalu)</summary><textarea data-tc="rows" rows="7">${esc(ted.rows)}</textarea></details>
   <div class="row tce-foot" style="justify-content:flex-start;margin-top:14px"><button class="btn red" data-tc="save">Zapisz</button><button class="btn" data-tc="cancel">Anuluj</button><button class="btn" data-tc="resetall">Przywróć wszystko do domyślnych</button></div></div>`;
   $("tedClose").onclick=()=>{ $("teamModal").classList.remove("on"); };
   $("teamModal").scrollTop=st[0]; if(sh) sh.scrollTop=st[1]; }
+/** Moves team k to the academy group v in the editor config; teams that were attached to k stay together under a new owner. */
+function acMove(k,v){ const c=ted.acad, ks=tcAllKeys("f1"), rest=v!==k?ks.filter(x=>x!==k&&acEff(x,c)===k):[]; if(rest.length){ const nk=rest[0]; rest.forEach(m=>{ if(nk===acadDef(m)) delete c.link[m]; else c.link[m]=nk; }); if(c.names[k]){ c.names[nk]=c.names[k]; } } if(v===acadDef(k)) delete c.link[k]; else c.link[k]=v; if(v!==k&&c.names[k]) delete c.names[k]; }
+/** Effective academy key of team k in an academy config. */
+function acEff(k,c){ const l=c.link[k]; return l!==undefined&&l!==""?l:acadDef(k); }
+/** Display name of an academy group in an academy config. */
+function acNameOf(g,c){ if(c.names[g]) return c.names[g]; if(ACAD_BASE[g]) return ACAD_BASE[g]; let n=g; try{ n=identAt(g,curSeason()).name||g; }catch(_){} return "Akademia "+n; }
+/** Builds the academy section of the team editor: one row per team with its academy choice and the academy name. */
+function tedAcadHTML(){ const c=ted.acad, keys=tcAllKeys("f1"), X=SXL, nm=k=>{ try{ return identAt(k,curSeason()).name||k; }catch(_){ return k; } };
+  const owners=keys.filter(k=>acEff(k,c)===k);
+  const rows=keys.map(k=>{ const e=acEff(k,c), mem=keys.filter(x=>acEff(x,c)===e), others=mem.filter(x=>x!==k).map(nm);
+    const opts=owners.map(g=>`<option value="${g}"${g===e?" selected":""}>${g===k?X("Własna akademia","Own academy"):X("Akademia: ","Academy: ")+esc(nm(g))}</option>`).join("")+(owners.includes(k)?"":`<option value="${k}">${X("Własna akademia","Own academy")}</option>`);
+    return `<div class="eng-row" style="display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center"><div class="eng-o" style="flex:1 1 130px"><b>${esc(nm(k))}</b>${others.length?`<small style="color:var(--mute);white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3">${X("Wspólna akademia z: ","Shares an academy with: ")}${esc(others.join(", "))}</small>`:""}</div><select data-tc="aclink" data-k="${k}" style="flex:1 1 170px;min-width:0">${opts}</select><input type="text" data-tc="acname" data-k="${e}" value="${esc(c.names[e]||"")}" placeholder="${esc(ACAD_BASE[e]||(X("Akademia ","")+nm(e)+X(""," Academy")))}" maxlength="60" style="flex:1 1 190px;min-width:0"><button class="btn" data-tc="acreset" data-k="${e}" data-t="${k}" ${(c.names[e]||c.link[k]!==undefined)?"":"disabled"}>${X("Domyślna","Default")}</button></div>`; }).join("");
+  return `<div class="tce-eng"><b>${X("Akademie","Academies")}</b><p class="tce-p" style="margin:4px 0 0">${X("Dla każdego zespołu wybierz akademię, do której należy, i wpisz jej nazwę. Dwa zespoły mogą dzielić jedną akademię (jak Red Bull i Racing Bulls), a zespół można odłączyć do własnej. Zmiana obejmuje składy, historię i wpisy akademii od następnego odświeżenia.","For each team, choose the academy it belongs to and enter the academy's name. Two teams can share one academy (like Red Bull and Racing Bulls), and a team can be detached into its own. The change applies to line-ups, history and academy posts from the next refresh.")}</p>${rows}</div>`; }
 /** Refreshes the preview of one team in the editor. */
 function tedRefresh(k){ const cs=curSeason(), cur=ted.era[k]||0, res=edIdent(k,cur), id=edIdent(k,cs==null?1e9:cs), [d1,d2]=defCol(k,id.name), p=document.getElementById("tedPrev"); if(p) p.innerHTML=tedPrevHTML(k,res);
   const h=document.querySelector('.tce-t[data-key="'+k+'"] .tce-hd'); if(h){ const b=h.querySelector("b"); if(b) b.textContent=id.name; const sw=h.querySelectorAll(".tce-sws i"); if(sw[0]) sw[0].style.background=id.c1||d1; if(sw[1]) sw[1].style.background=id.c2||d2; } }
@@ -5726,6 +5785,8 @@ function retroRenameText(pairs){ if(!pairs.length) return; const ex=s=>s.replace
   (state.articles||[]).forEach(a=>{ ["title","lead","ctx","body"].forEach(f=>{ if(a[f]) a[f]=fx(a[f]); }); });
   const rt=t=>{ t.text=fx(t.text); if(t.team) t.team=tm(t.team); if(t.card&&t.card.team) t.card.team=tm(t.card.team); if(t.thread) t.thread=t.thread.map(fx); if(t.poll&&t.poll.o) t.poll.o.forEach(o=>{ o.t=fx(o.t); }); (t.replies||[]).forEach(r=>{ r.text=fx(r.text); }); };
   (state.tweets||[]).forEach(rt); }
+/** Sanitises the academy settings before saving (drops values equal to the defaults). */
+function tedAcadClean(a){ const out={names:{},link:{}}; Object.entries((a&&a.names)||{}).forEach(([k,v])=>{ v=String(v||"").trim().slice(0,60); if(v&&v!==ACAD_BASE[k]) out.names[k]=v; }); Object.entries((a&&a.link)||{}).forEach(([k,v])=>{ if(v&&v!==acadDef(k)) out.link[k]=String(v); }); return (Object.keys(out.names).length||Object.keys(out.link).length)?out:null; }
 /** Writes the settings to localStorage from the editor. */
 function tedPersist(){ try{ localStorage.setItem(LS_SET,JSON.stringify(settings)); return true; }catch(e){ return false; } }
 /** Validates and saves the team editor configuration. */
@@ -5734,12 +5795,12 @@ function tedSave(){ const cs=curSeason(), lim=cs==null?1e9:cs, keys=[...tcAllKey
   const names=k=>{ const s=new Set([curN(k)]); tcEras(k).forEach(e=>e.name&&s.add(e.name)); const c=tcCfg()[k]; ((c&&c.known)||[]).forEach(x=>s.add(x)); return [...s]; };
   const before={}; keys.forEach(k=>{ before[k]={cur:curN(k),names:names(k)}; });
   const nc=tedClean(ted.cfg); Object.keys(nc.teams).forEach(k=>{ const t=nc.teams[k], have=new Set(t.eras.map(e=>e.name).filter(Boolean)), kn=new Set(t.known||[]); ((before[k]&&before[k].names)||[]).forEach(n=>{ if(!have.has(n)) kn.add(n); }); if(kn.size) t.known=[...kn]; });
-  const oldCfg=settings.tcfg, oldRows=settings.teamRows, oldEng=settings.engineNames; settings.tcfg=nc; settings.engineNames=Object.assign({},ted.eng||{}); tcReset();
+  const oldCfg=settings.tcfg, oldRows=settings.teamRows, oldEng=settings.engineNames, oldAcad=settings.acad; settings.acad=tedAcadClean(ted.acad); settings.tcfg=nc; settings.engineNames=Object.assign({},ted.eng||{}); tcReset();
   /* names a team used before must stay known even if its config was removed (e.g. reset to defaults), so the already stored data is mapped back to the current name */
   keys.forEach(k=>{ const nn=curN(k), extra=((before[k]&&before[k].names)||[]).filter(n=>nkx(n)!==nkx(nn)); if(!extra.length) return; const t=nc.teams[k]||(nc.teams[k]={eras:[{from:0}]}), kn=new Set(t.known||[]); extra.forEach(n=>kn.add(n)); t.known=[...kn]; }); tcReset();
   const rows=String(ted.rows||"").split("\n").map(l=>l.split("=>")).filter(a=>a.length>=2&&a[0].trim()&&a.slice(1).join("=>").trim()).map(a=>({from:a[0].trim(),to:a.slice(1).join("=>").trim()}));
   settings.teamRows=rows.length?rows:null;
-  if(!tedPersist()){ settings.tcfg=oldCfg; settings.teamRows=oldRows; settings.engineNames=oldEng; tcReset(); toast("Nie udało się zapisać: grafiki zajmują zbyt dużo miejsca w pamięci przeglądarki. Użyj mniejszych obrazów lub usuń część.","err"); return; }
+  if(!tedPersist()){ settings.tcfg=oldCfg; settings.teamRows=oldRows; settings.engineNames=oldEng; settings.acad=oldAcad; tcReset(); toast("Nie udało się zapisać: grafiki zajmują zbyt dużo miejsca w pamięci przeglądarki. Użyj mniejszych obrazów lub usuń część.","err"); return; }
   const allK=[...new Set([...keys,...Object.keys(nc.teams)])], pairs=[]; let rb=false;
   allK.forEach(k=>{ const o=before[k]?before[k].cur:null, n=curN(k); if(o&&nkx(o)!==nkx(n)){ const rebrand=cs!=null&&cs>0&&actFrom(k)===cs; pairs.push({o,n,text:!rebrand}); } });
   tcReset(); const s=state.snapshot; if(s){ applyTeamMap(s); rb=rebrandsFor(s).some(x=>!(state.rbDone||{})[x.id]); }
@@ -5749,7 +5810,7 @@ function tedSave(){ const cs=curSeason(), lim=cs==null?1e9:cs, keys=[...tcAllKey
   toast(rb?"Zapisano. Zmianę w bieżącym sezonie opisze artykuł i wpisy po kliknięciu „Aktualizuj dane”.":"Zapisano ustawienia zespołów.","ok"); }
 /** Handles clicks in the team editor. */
 function tedClick(ev){ const b=ev.target.closest("[data-tc]"); if(!b||!ted) return; const a=b.dataset.tc, k=b.dataset.k, f=b.dataset.f, cs=curSeason();
-  if(["file","col","name","off","games","pal","rows","import","eng"].includes(a)) return;
+  if(["file","col","name","off","games","pal","rows","import","eng","acname","aclink"].includes(a)) return;
   const E=()=>edEra(k,ted.era[k]||0);
   if(a==="tab"){ ted.tab=b.dataset.v; ted.open=null; }
   else if(a==="open"){ ted.open=ted.open===k?null:k; }
@@ -5767,12 +5828,14 @@ function tedClick(ev){ const b=ev.target.closest("[data-tc]"); if(!b||!ted) retu
     ted.cfg.custom=ted.cfg.custom||[]; ted.cfg.custom.push({key,label:nm,kind}); const t=edTeam(key); t.eras[0].name=nm; t.eras[0].c1=p[0]; t.eras[0].c2=p[1]; const g=($("tedNG").value||"").trim(); if(g) t.games=g; ted.tab=kind; ted.open=key; ted.era[key]=0; }
   else if(a==="save") return tedSave();
   else if(a==="engreset"){ delete ted.eng[b.dataset.eo]; }
+  else if(a==="acreset"){ delete ted.acad.names[k]; const t=b.dataset.t; if(t&&ted.acad.link[t]!==undefined) acMove(t,acadDef(t)); }
   else if(a==="cancel"){ $("teamModal").classList.remove("on"); ted=null; return; }
-  else if(a==="export"){ const bl=new Blob([JSON.stringify(ted.cfg)],{type:"application/json"}), u=URL.createObjectURL(bl), l=document.createElement("a"); l.href=u; l.download="paddock-wire-zespoly.json"; l.click(); setTimeout(()=>URL.revokeObjectURL(u),2000); return; }
-  else if(a==="resetall"){ if(!confirm("Przywrócić wszystkie zespoły do ustawień domyślnych?")) return; ted.cfg={teams:{},custom:[]}; ted.open=null; ted.era={}; }
+  else if(a==="export"){ const bl=new Blob([JSON.stringify(Object.assign({},ted.cfg,{acad:ted.acad}))],{type:"application/json"}), u=URL.createObjectURL(bl), l=document.createElement("a"); l.href=u; l.download="paddock-wire-zespoly.json"; l.click(); setTimeout(()=>URL.revokeObjectURL(u),2000); return; }
+  else if(a==="resetall"){ if(!confirm("Przywrócić wszystkie zespoły do ustawień domyślnych?")) return; ted.cfg={teams:{},custom:[]}; ted.acad={names:{},link:{}}; ted.open=null; ted.era={}; }
   drawTeamEd(); }
 /** Handles typing in the team editor. */
 function tedInput(ev){ const el=ev.target, a=el.dataset&&el.dataset.tc; if(!a||!ted) return; const k=el.dataset.k;
+  if(a==="acname"){ const v=el.value.trim(); if(v&&v!==ACAD_BASE[k]) ted.acad.names[k]=v; else delete ted.acad.names[k]; const r=el.parentNode.querySelector("[data-tc=acreset]"); if(r) r.disabled=!(ted.acad.names[k]||ted.acad.link[r.dataset.t]!==undefined); return; }
   if(a==="eng"){ const o=el.dataset.eo, v=el.value.trim(); if(v&&v!==o) ted.eng[o]=v; else delete ted.eng[o]; const r=el.parentNode.querySelector("[data-tc=engreset]"); if(r) r.disabled=!ted.eng[o]; return; }
   if(a==="name"||a==="off"){ const e=edEra(k,ted.era[k]||0), f=el.dataset.f, v=el.value.trim(); if(v) e[f]=v; else delete e[f]; tedRefresh(k); }
   else if(a==="col"){ const e=edEra(k,ted.era[k]||0), inh=edIdent(k,(ted.era[k]||0)-1), [d1,d2]=defCol(k,inh.name); if(!e.c1) e.c1=inh.c1||d1; if(!e.c2) e.c2=inh.c2||d2; e[el.dataset.f]=el.value;
@@ -5781,11 +5844,12 @@ function tedInput(ev){ const el=ev.target, a=el.dataset&&el.dataset.tc; if(!a||!
   else if(a==="rows"){ ted.rows=el.value; } }
 /** Handles changes of inputs in the team editor. */
 function tedChange(ev){ const el=ev.target, a=el.dataset&&el.dataset.tc; if(!a||!ted) return; const k=el.dataset.k;
+  if(a==="aclink"){ acMove(k,el.value); drawTeamEd(); return; }
   if(a==="file"){ const f=el.dataset.f, file=el.files&&el.files[0]; if(!file) return; tcImg(file,f).then(d=>{ edEra(k,ted.era[k]||0)[f]=d; drawTeamEd(); }).catch(e=>toast(e.message,"err")); }
   else if(a==="pal"){ const e=edEra(k,ted.era[k]||0); if(el.checked){ const inh=edIdent(k,(ted.era[k]||0)-1), [d1,d2]=defCol(k,inh.name); e.c1=e.c1||inh.c1||d1; e.c2=e.c2||inh.c2||d2; } else { delete e.c1; delete e.c2; } drawTeamEd(); }
-  else if(a==="import"){ const file=el.files&&el.files[0]; if(!file) return; file.text().then(t=>{ const o=JSON.parse(t); if(!o||typeof o!=="object"||!o.teams) throw new Error("Nieprawidłowy plik konfiguracji."); ted.cfg=tcClone(o); ted.open=null; ted.era={}; drawTeamEd(); toast("Wczytano konfigurację. Kliknij „Zapisz”, aby ją zastosować.","ok"); }).catch(e=>toast("Import nieudany: "+e.message,"err")); } }
+  else if(a==="import"){ const file=el.files&&el.files[0]; if(!file) return; file.text().then(t=>{ const o=JSON.parse(t); if(!o||typeof o!=="object"||!o.teams) throw new Error("Nieprawidłowy plik konfiguracji."); ted.cfg=tcClone(o); if(o.acad&&typeof o.acad==="object") ted.acad={names:Object.assign({},o.acad.names),link:Object.assign({},o.acad.link)}; ted.open=null; ted.era={}; drawTeamEd(); toast("Wczytano konfigurację. Kliknij „Zapisz”, aby ją zastosować.","ok"); }).catch(e=>toast("Import nieudany: "+e.message,"err")); } }
 /** Opens the team editor. */
-function openTeamEditor(){ ted={cfg:tcClone(settings.tcfg),eng:Object.assign({},settings.engineNames||{}),tab:"f1",open:null,era:{},rows:teamRows().map(r=>r.from+" => "+r.to).join("\n")}; drawTeamEd(); $("teamModal").classList.add("on"); }
+function openTeamEditor(){ ted={acad:{names:Object.assign({},acadCfg().names),link:Object.assign({},acadCfg().link)},cfg:tcClone(settings.tcfg),eng:Object.assign({},settings.engineNames||{}),tab:"f1",open:null,era:{},rows:teamRows().map(r=>r.from+" => "+r.to).join("\n")}; drawTeamEd(); $("teamModal").classList.add("on"); }
 $("teamSheet").addEventListener("click",tedClick); $("teamSheet").addEventListener("input",tedInput); $("teamSheet").addEventListener("change",tedChange);
 /** Renders the AI status line of the empty-state hero. */
 function renderEmptyStatus(){ const el=$("sAiTxt"); if(!el) return; if($("sNoAI")) $("sNoAI").checked=noAI(); let ok=false; try{ ok=hasAI()||noAI(); }catch(e){}
@@ -5912,7 +5976,7 @@ loadAll(); applyNoAI(); updateTokens(); renderAll(); setTimeout(resumePending,80
 /* ---------- ekran powitalny ---------- */
 const WL_KEY="pw_welcome_seen_v03";
 /* ===== Wiki, Changelog i wersja programu ===== */
-const APP_VERSION="0.6.0", VER_LABEL=APP_VERSION+" (early access)";
+const APP_VERSION="0.7.0", VER_LABEL=APP_VERSION+" (early access)";
 /* Changelog: najnowsza wersja na górze. Nowe wpisy dodawaj WYŁĄCZNIE na wyraźne polecenie zmiany wersji programu. */
 /*EN_WIKI_START*/
 const WIKI_GROUPS_EN=[["Start",["start","top"]],["Portal tabs",["news","x","results","calendar","squad","academy","grid","stats","hof"]],["Settings",["set-ai","set-data","set-sav","set-diag"]],["Modes and content",["noai","how"]],["Information",["about"]]];
@@ -5954,6 +6018,8 @@ const WIKI_EN=[
   <h4>Paddock Radio</h4><p>After every Grand Prix the account posts 1 to 3 team radio cards, and the winner always gets one. A card shows the driver's number and surname in the team colour and a short dialogue: the driver says something, the engineer answers and sometimes the driver replies. Each driver has a fixed personality (hot-headed, cool or warm), so the same driver sounds the same from race to race, and swearing is always bleeped out. Ferrari drivers sometimes open a winning radio with “Grazie ragazzi!”. When a drivers' or constructors' title is decided, dedicated champion messages appear. The lines are put together by the portal itself from a pool of over 10,000, without AI and without tokens, and the engineers' names are fictional.</p>
   <h4>Team anniversaries</h4><p>Team accounts post about milestones from their history (debuts, first wins, first titles) on the matching day of the season. Only events from the current season's calendar appear, and each is posted once.</p>
   <h4>Milestones and records</h4><p>After a race the F1 account posts when a driver reaches a milestone: every 50 starts, every 10 wins or podiums, poles, fastest laps and career points. It also posts all-time records. The career totals combine the records the game stores from before the start with the seasons played since, and each kind of post has 1,000 wording variants.</p>
+  <h4>Live transfers</h4><p>Transfers found in a newer save are posted immediately, up to 3 at a time. The rest follow the earlier system, spread over the transfer windows. It always works.</p>
+  <h4>Double DNF</h4><p>When both cars of a team fail to finish a race, the team account posts a separate post.</p>
   <h4>End of a career</h4><p>When a driver retires, the F1 account thanks him with his key statistics, and every team he raced for adds a post with his numbers in that team's colours.</p>
   <h4>Previous seasons</h4><p>Posts and articles for the two previous seasons found in the save are generated after loading and are available on the team profiles. Seasons that only have final tables are skipped. This works in No-AI mode too.</p>`},
  {id:"results",t:"Results",h:`
@@ -5980,7 +6046,8 @@ const WIKI_EN=[
   <h4>Championship counters</h4><p>The team banner and the profile show the number of constructors' and drivers' titles with trophies. Hover over a number to see the years, and for drivers also who won them. The count includes history up to 2022 and the champions found in the save.</p>`},
  {id:"academy",t:"Academy",h:`
   <h4>Line-up</h4><p>The teams' academy juniors in F2 and F3 along with their results.</p>
-  <h4>History</h4><p>Drivers who came through the academies and their later careers.</p>`},
+  <h4>History</h4><p>Drivers who came through the academies and their later careers. The history is built from the contracts in the save, year by year, and marks “Joined the academy” and “Promotion to Reserve”. A driver up to age 22, or racing in junior series, belongs to the academy. An older one without such a start is a reserve.</p>
+  <h4>Your own academies</h4><p>In the team editor you can rename an academy and attach or detach a team, so that two teams share one academy, like Red Bull. “Default” restores the name and the link.</p>`},
  {id:"grid",t:"Grid",h:`
   <h4>Current season</h4><p>All the drivers and teams of the season, with profiles and comparisons. Drivers are described by class: elite, front-runner, midfield or backmarker.</p>
   <h4>Next-season grid</h4><p>The expected line-up of the grid next season, based on signed contracts. After the transfer posts the F1 account publishes a summary of this grid.</p>`},
@@ -5990,7 +6057,7 @@ const WIKI_EN=[
   <h4>Drivers and Teams</h4><p>Tables and breakdowns of drivers and teams. The tables can be sorted by column.</p>
   <h4>Cars (F1 only)</h4><p>A comparison of the cars, where the best in each category is 100%, expectations for the teams, and a breakdown of engines and their suppliers (power, wins, podiums, DNFs).</p>
   <h4>Head-to-heads</h4><p>Teammate duels: wins in qualifying and in races.</p>
-  <h4>Races</h4><p>Round results at a glance and a map of finishing positions in every round.</p>`},
+  <h4>Races</h4><p>Round results at a glance and a map of finishing positions in every round. Sprints appear next to the races, with the flag and number of the Grand Prix.</p>`},
  {id:"set-ai",t:"Settings: AI connection",h:`
   <h4>AI provider</h4><p>The service that writes the articles and posts: Gemini, OpenAI, Anthropic, OpenRouter, Mistral, Groq, DeepSeek, xAI, Together AI, Ollama, LM Studio or your own OpenAI-compatible server.</p>
   <h4>Model</h4><p>The model name. A cheap, fast one is set by default, but you can type any model. For local servers the “Detect models on the server” button fetches the list of available ones.</p>
@@ -6065,6 +6132,18 @@ const WIKI_EN=[
   <p>The articles, posts and statements in the portal are fictional, invented entertainment. They do not reflect real events or the opinions of real people.</p>`}
 ];
 const CHANGELOG_EN=[
+ {v:"0.7.0",d:"06.12.2026",g:[
+  ["Major changes",[
+   "Stats Corner, “Races” tab: sprints now appear next to the races in the finishing-position map, with the flag and number of each Grand Prix.",
+   "Team editor: you can rename an academy, and attach or detach teams. Two or more teams can share one academy, like Red Bull. “Default” also restores the name and the link. The academy banner fits three or more cars.",
+   "Transfers found in a newer save are posted immediately, up to 3 at a time. The rest follow the earlier system, spread over the transfer windows. It always works, no setting needed.",
+   "Academy history marks “Joined the academy” and “▲ Promotion to Reserve · Team”."
+  ]],
+  ["Minor changes",[
+   "A double DNF in one race has its own posts from the team accounts, with 400 wording variants.",
+   "Retired drivers show “Retired from F1” instead of “No team” in the profile and the career history."
+  ]]
+ ]},
  {v:"0.6.0",d:"28.11.2026",g:[
   ["Major changes",[
    "New “Calendar” tab: every round as a tile with the flag and code of the Grand Prix, F2 and F3 badges, a Sprint badge, completion status and the winner. Clicking a completed round opens that Grand Prix in Results.",
@@ -6217,6 +6296,18 @@ const CHANGELOG_EN=[
 ];
 /*EN_WIKI_END*/
 const CHANGELOG=LANG==="en"?CHANGELOG_EN:[
+ {v:"0.7.0",d:"06.12.2026",g:[
+  ["Duże zmiany",[
+   "Kącik statystyczny, zakładka „Wyścigi”: sprinty są teraz widoczne obok wyścigów w mapie pozycji na mecie, z flagą i numerem każdego Grand Prix.",
+   "Edytor zespołów: możesz zmienić nazwę akademii oraz przyłączać i odłączać zespoły. Dwa zespoły lub więcej mogą mieć jedną akademię, jak Red Bull. „Domyślne” przywraca też nazwę i przypisanie. Baner akademii mieści trzy lub więcej bolidów.",
+   "Transfery znalezione w nowszym zapisie pojawiają się od razu, po maksymalnie 3 naraz. Reszta idzie dawnym systemem, rozłożona na okna transferowe. Działa zawsze, bez ustawień.",
+   "Historia akademii oznacza „Dołączył do akademii” oraz „▲ Awans na rezerwowego · Zespół”."
+  ]],
+  ["Małe zmiany",[
+   "Podwójne DNF w jednym wyścigu ma własne wpisy kont zespołów, w 400 wariantach tekstu.",
+   "Kierowcy na emeryturze mają w profilu i historii kariery napis „Zakończył karierę w F1” zamiast „Bez zespołu”."
+  ]]
+ ]},
  {v:"0.6.0",d:"28.11.2026",g:[
   ["Duże zmiany",[
    "Nowa zakładka „Kalendarz”: każda runda jako kafelek z flagą i kodem Grand Prix, plakietkami F2 i F3, plakietką Sprint, statusem ukończenia i zwycięzcą. Kliknięcie zakończonej rundy otwiera dany Grand Prix w Wynikach.",
@@ -6405,6 +6496,8 @@ const WIKI=LANG==="en"?WIKI_EN:[
   <h4>Paddock Radio</h4><p>Po każdym Grand Prix konto publikuje od 1 do 3 kart z komunikatami radiowymi, a zwycięzca ma kartę zawsze. Karta pokazuje numer i nazwisko kierowcy w kolorze zespołu oraz krótki dialog: kierowca mówi, inżynier odpowiada, a czasem kierowca odpowiada inżynierowi. Każdy kierowca ma stały charakter (wybuchowy, flegmatyczny albo żartobliwy), więc ten sam kierowca brzmi tak samo z wyścigu na wyścig, a przekleństwa są zawsze wykropkowane. Kierowcy Ferrari czasem otwierają zwycięskie radio słowami „Grazie ragazzi!”. Gdy rozstrzyga się tytuł kierowców lub konstruktorów, pojawiają się osobne komunikaty mistrzów. Kwestie składa sam portal z puli ponad 10 000, bez AI i bez tokenów, a imiona inżynierów są zmyślone.</p>
   <h4>Rocznice zespołów</h4><p>Konta zespołów publikują wpisy o kamieniach milowych ze swojej historii (debiuty, pierwsze zwycięstwa, pierwsze tytuły) w odpowiednim dniu sezonu. Pojawiają się tylko wydarzenia z kalendarza bieżącego sezonu, a każde tylko raz.</p>
   <h4>Kamienie milowe i rekordy</h4><p>Po wyścigu konto F1 publikuje wpis, gdy kierowca osiągnie kamień milowy: co 50 startów, co 10 zwycięstw lub podiów, pole position, najszybsze okrążenia i punkty w karierze. Publikuje też rekordy wszech czasów. Sumy kariery łączą rekordy, które gra zapisuje sprzed startu, z sezonami rozegranymi od tamtej pory, a każdy rodzaj wpisu ma 1000 wariantów tekstu.</p>
+  <h4>Transfery na bieżąco</h4><p>Transfery wykryte w nowszym zapisie pojawiają się od razu, po maksymalnie 3 naraz. Pozostałe idą dawnym systemem, rozłożone na okna transferowe. Działa zawsze.</p>
+  <h4>Podwójne DNF</h4><p>Gdy oba bolidy zespołu nie ukończą wyścigu, konto zespołu publikuje osobny wpis.</p>
   <h4>Koniec kariery</h4><p>Gdy kierowca kończy karierę, konto F1 dziękuje mu wraz z najważniejszymi statystykami, a każdy zespół, w którym jeździł, dodaje wpis z jego liczbami w barwach tego zespołu.</p>
   <h4>Poprzednie sezony</h4><p>Wpisy i artykuły z dwóch poprzednich sezonów znalezionych w zapisie powstają po wczytaniu i są dostępne na profilach zespołów. Sezony, w których są tylko tabele końcowe, są pomijane. Działa to też w trybie bez AI.</p>`},
  {id:"results",t:"Wyniki",h:`
@@ -6431,7 +6524,8 @@ const WIKI=LANG==="en"?WIKI_EN:[
   <h4>Liczniki mistrzostw</h4><p>Baner zespołu i profil pokazują liczbę tytułów konstruktorów i kierowców z pucharami. Najedź na liczbę, aby zobaczyć lata, a przy kierowcach także to, kto je zdobył. Liczba obejmuje historię do 2022 roku oraz mistrzów znalezionych w zapisie.</p>`},
  {id:"academy",t:"Akademia",h:`
   <h4>Skład</h4><p>Juniorzy akademii zespołów w F2 i F3 wraz z ich wynikami.</p>
-  <h4>Historia</h4><p>Kierowcy, którzy przeszli przez akademie, i ich dalsza kariera.</p>`},
+  <h4>Historia</h4><p>Kierowcy, którzy przeszli przez akademie, i ich dalsza kariera. Historia powstaje z kontraktów w zapisie, rok po roku, i oznacza „Dołączył do akademii” oraz „Awans na rezerwowego”. Do akademii należy kierowca do 22 lat lub startujący w seriach juniorskich, starszy bez takiego startu jest rezerwowym.</p>
+  <h4>Własne akademie</h4><p>W edytorze zespołów możesz zmienić nazwę akademii oraz przyłączyć lub odłączyć zespół, tak że dwa zespoły dzielą jedną akademię, jak Red Bull. „Domyślne” przywraca nazwę i przypisanie.</p>`},
  {id:"grid",t:"Stawka",h:`
   <h4>Obecny sezon</h4><p>Wszyscy kierowcy i zespoły sezonu z profilami i porównaniami. Kierowcy są opisani klasą: elita, czołówka, środek lub dół stawki.</p>
   <h4>Grid na kolejny sezon</h4><p>Przewidywany skład stawki w następnym sezonie na podstawie podpisanych kontraktów. Po postach o transferach konto F1 publikuje podsumowanie tej stawki.</p>`},
@@ -6441,7 +6535,7 @@ const WIKI=LANG==="en"?WIKI_EN:[
   <h4>Kierowcy i Zespoły</h4><p>Tabele i zestawienia kierowców oraz zespołów. Tabele można sortować po kolumnach.</p>
   <h4>Bolidy (tylko F1)</h4><p>Porównanie bolidów, gdzie najlepszy w kategorii to 100%, oczekiwania wobec zespołów oraz zestawienie silników i ich dostawców (moc, wygrane, podia, DNF).</p>
   <h4>Pojedynki</h4><p>Pojedynki partnerów z zespołu: wygrane w kwalifikacjach i w wyścigach.</p>
-  <h4>Wyścigi</h4><p>Wyniki rund w skrócie oraz mapa pozycji na mecie w każdej rundzie.</p>`},
+  <h4>Wyścigi</h4><p>Wyniki rund w skrócie oraz mapa pozycji na mecie w każdej rundzie. Sprinty są obok wyścigów, z flagą i numerem Grand Prix.</p>`},
  {id:"set-ai",t:"Ustawienia: Połączenie AI",h:`
   <h4>Dostawca AI</h4><p>Usługa, która pisze artykuły i wpisy: Gemini, OpenAI, Anthropic, OpenRouter, Mistral, Groq, DeepSeek, xAI, Together AI, Ollama, LM Studio albo własny serwer zgodny z OpenAI.</p>
   <h4>Model</h4><p>Nazwa modelu. Domyślnie ustawiony jest tani i szybki, ale można wpisać dowolny. Dla serwerów lokalnych przycisk „Wykryj modele na serwerze” pobiera listę dostępnych.</p>
@@ -6562,18 +6656,19 @@ function openWhatsNew(){
   const it=(t,m,pp,cl)=>`<div class="wn-it"><b>${t}</b><div class="wn-mock${cl?" "+cl:""}">${m}</div><p>${pp}</p></div>`;
   const pill=(t,on)=>`<span style="font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:99px;border:1px solid var(--line);${on?"background:var(--red);border-color:var(--red);color:var(--onred)":"color:var(--mute)"}">${t}</span>`;
   const cal=`<div class="ct done" style="--c:#e10600;pointer-events:none"><div class="ct-l"><div class="ct-fb"><span class="gb f2">F2</span><span class="gb f3 off">F3</span></div><div class="ct-n"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><div class="ct-m"><div class="ct-top"><b class="ct-code">MIA</b><span class="ct-sb">Sprint</span></div><div class="ct-name" style="margin:6px 0 0">Miami</div></div><div class="ct-d"><b>4</b><span>${L("maj","May")}</span></div><div class="ct-w"><div><small class="cl">${L("Zwycięzca","Winner")}</small><div class="rtn"><div><b>${L("Pierwszy Kierowca","First Driver")}</b></div></div></div></div></div>`;
-  const hof=`<div class="hof-t" style="grid-template-columns:1fr;gap:6px"><div class="hof-r"><span class="hof-p">1</span><div class="hof-d"><b>${L("Kierowca A","Driver A")}</b><small>2008, 2014 … 2020</small></div><span class="as-tr"><img src="${TR_IMG.d}" alt=""><b>7</b></span></div><div class="hof-r"><span class="hof-p">2</span><div class="hof-d"><b>${L("Kierowca B","Driver B")}</b><small>1994, 1995 … 2004</small></div><span class="as-tr"><img src="${TR_IMG.d}" alt=""><b>7</b></span></div><div class="hof-r"><span class="hof-p">3</span><div class="hof-d"><b>${L("Kierowca C","Driver C")}</b><small>1951, 1954 … 1957</small></div><span class="as-tr"><img src="${TR_IMG.d}" alt=""><b>5</b></span></div></div>`;
-  let mcard=""; { const prev=settings.logosOnly; settings.logosOnly=true; try{ mcard=cardHTML({k:"ms",team:"Ferrari",driver:L("Jan Kowalski","John Smith"),l1:L("50. ZWYCIĘSTWO","50TH WIN"),l2:"MIAMI"}); }catch(_){ mcard=""; } settings.logosOnly=prev; }
-  const cnt=`<div class="as-st" style="display:flex;gap:16px;align-items:center;justify-content:center;padding:6px 0"><span class="as-tr" style="display:flex;align-items:center;gap:6px"><img src="${TR_IMG.c}" alt="" style="height:36px;width:auto"><b style="font-size:24px">16</b></span><span class="as-tr" style="display:flex;align-items:center;gap:6px"><img src="${TR_IMG.d}" alt="" style="height:36px;width:auto"><b style="font-size:24px">15</b></span></div>`;
-  const ses=`<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px">${["FP1","FP2","FP3","Q","SPR",L("WYŚ","RACE")].map((x,i)=>pill(x,i===3)).join("")}</div><div style="font-size:12.5px;display:flex;justify-content:space-between;padding:3px 0"><span>Q1</span><b style="color:#facc15">1:27.241</b></div><div style="font-size:12.5px;display:flex;justify-content:space-between;padding:3px 0"><span>Q2</span><b style="color:#facc15">1:26.870</b></div><div style="font-size:12.5px;display:flex;justify-content:space-between;padding:3px 0"><span>${L("Najszybsze okr.","Fastest lap")}</span><b style="color:#c084fc">1:29.012</b></div><div style="font-size:12.5px;display:flex;justify-content:space-between;padding:3px 0"><span>DNF</span><b style="color:#ef4444">—</b></div>`;
-  const acc=`<div class="wn-pr"><i style="background:#888"></i><b>${L("Stara nazwa","Old name")}</b><small>✕</small></div><div class="wn-pr"><i style="background:#e10600"></i><b>${L("Nowa nazwa, to samo konto","New name, same account")}</b><small style="color:#22c55e">✓</small></div>`;
+  const heat=`<div style="display:grid;grid-template-columns:auto repeat(4,1fr);gap:4px;align-items:center;font-size:11px"><span></span>${[["AUS","S"],["CHN","R"],["MIA","S"],["MIA","R"]].map(x=>`<b style="text-align:center;color:var(--mute);font-size:10px">${x[0]}<br>${x[1]==="S"?"SPR":L("WYŚ","RACE")}</b>`).join("")}${[["Kierowca A","Driver A",[1,2,1,3]],["Kierowca B","Driver B",[3,1,4,1]],["Kierowca C","Driver C",[2,5,2,6]]].map(r=>`<b style="font-size:11.5px">${L(r[0],r[1])}</b>${r[2].map(n=>`<span style="text-align:center;padding:5px 0;border-radius:6px;font-weight:800;background:rgba(var(--ovc),${n===1?.22:.07})">${n}</span>`).join("")}`).join("")}</div>`;
+  const ac=`<div class="wn-pr on"><i style="background:#1e41ff"></i><b>${L("Moja Akademia","My Academy")}</b><small>✎</small></div><div class="wn-pr"><i style="background:#1e41ff"></i><b>Red Bull</b><small>🔗</small></div><div class="wn-pr"><i style="background:#6692ff"></i><b>Racing Bulls</b><small>🔗</small></div><div class="wn-pr"><i style="background:#888"></i><b>Haas</b><small>${L("odłączony","detached")}</small></div>`;
+  const tr=`<div class="wn-pr on"><i style="background:#e10600"></i><b>${L("Kierowca A → Ferrari","Driver A → Ferrari")}</b><small>${L("od razu","instantly")}</small></div><div class="wn-pr"><i style="background:#1e41ff"></i><b>${L("Kierowca B → Red Bull","Driver B → Red Bull")}</b><small>${L("od razu","instantly")}</small></div><div class="wn-pr"><i style="background:#888"></i><b>${L("Kierowca C → Haas","Driver C → Haas")}</b><small>${L("okno","window")}</small></div>`;
+  const dnf=`<div class="wn-ann"><div class="wn-t"><i></i>Ferrari</div><div class="wn-bd">DNF · DNF</div><div class="wn-x">${L("Dwa bolidy, zero punktów. W garażu zapadła cisza.","Two cars, zero points. The garage went quiet.")}</div></div>`;
+  const hist=`<div class="wn-pr"><em>2026</em><b>Red Bull</b><small>${L("Dołączył do akademii","Joined the academy")}</small></div><div class="wn-pr"><em>2027</em><b>Red Bull</b><small></small></div><div class="wn-pr on"><em>2028</em><b>Haas</b><small>${L("▲ Awans na rezerwowego","▲ Promotion to Reserve")}</small></div>`;
+  const ret=`<div class="wn-ann"><div class="wn-t"><i style="background:#888"></i>${L("Kierowca A","Driver A")}</div><div class="wn-bd">${L("EMERYTURA","RETIRED")}</div><div class="wn-x"><b>${L("Zakończył karierę w F1","Retired from F1")}</b></div></div>`;
   $("wnBody").innerHTML=
-   it(L("Nowy Kalendarz","New Calendar"),cal,L("Wszystkie rundy sezonu jako kafelki: flaga, kod GP, plakietki F2/F3 i Sprint, status oraz zwycięzca. Kliknięcie zakończonej rundy otwiera ją w Wynikach.","Every round of the season as a tile: flag, GP code, F2/F3 and Sprint badges, status and the winner. Clicking a completed round opens it in Results."))+
-   it("Hall of Fame",hof,L("Najlepsi wszech czasów: tytuły kierowców i konstruktorów z historią do 2022 roku, ostatni mistrzowie, rankingi i rekordy sezonu.","The all-time best: drivers' and constructors' titles with history up to 2022, the latest champions, leaderboards and season records."))+
-   it(L("Kamienie milowe i rekordy","Milestones and records"),`<div class="nb">${mcard}</div>`,L("Konto F1 pisze o okrągłych liczbach i rekordach, a kończącym karierę kierowcom dziękuje wraz z zespołami. Każdy rodzaj wpisu ma 1000 wariantów tekstu.","The F1 account posts about round numbers and records and thanks retiring drivers together with their teams. Every kind of post has 1,000 wording variants."),"nb")+
-   it(L("Liczniki mistrzostw","Championship counters"),cnt,L("W profilu zespołu: tytuły konstruktorów i kierowców z pucharami. Najedź, aby zobaczyć lata i zwycięzców.","In the team profile: constructors' and drivers' titles with trophies. Hover to see the years and the winners."))+
-   it(L("Wyniki sesja po sesji","Results session by session"),ses,L("Trening, kwalifikacje, sprint i wyścig osobno. Najlepsze czasy Q są złote, najszybsze okrążenie fioletowe, DNF czerwone.","Practice, qualifying, sprint and race separately. Best Q times are gold, the fastest lap is purple, DNFs are red."))+
-   it(L("Konta zespołów zawsze spójne","Team accounts always in sync"),acc,L("Zmiana nazwy zespołu edytuje istniejące konto i jego wpisy, zamiast zakładać nowe.","Renaming a team edits the existing account and its posts instead of creating a new one.")+`<br><small style="color:var(--mute)"><b>${L("Zgłosił","Reported by")} bruzimaki</b></small>`);
+   it(L("Sprinty w Wyścigach","Sprints in Races"),heat,L("W Kąciku statystycznym sprinty są obok wyścigów, z flagą i numerem Grand Prix.","In the Stats Corner the sprints sit next to the races, with the flag and number of the Grand Prix."))+
+   it(L("Własne akademie","Your own academies"),ac,L("Zmień nazwę akademii, a dwa zespoły lub więcej połącz w jedną, jak Red Bull. „Domyślne” przywraca ustawienia.","Rename an academy and join two or more teams into one, like Red Bull. “Default” restores the settings."))+
+   it(L("Transfery od razu","Instant transfers"),tr,L("Nowy transfer wykryty w zapisie pojawia się od razu, po 3 naraz. Reszta idzie dawnym systemem, w oknach transferowych.","A new transfer found in the save appears at once, 3 at a time. The rest follow the old system, in the transfer windows."))+
+   it(L("Historia akademii","Academy history"),hist,L("Rok po roku, według kontraktów z zapisu, z oznaczeniem dołączenia do akademii i awansu na rezerwowego.","Year by year, from the contracts in the save, marking joining the academy and promotion to Reserve."))+
+   it(L("Podwójne DNF","Double DNF"),dnf,L("Gdy oba bolidy zespołu odpadną, konto zespołu pisze osobny wpis.","When both cars of a team retire, the team account writes its own post."))+
+   it(L("Koniec kariery","Retirement"),ret,L("Kierowcy na emeryturze mają w profilu napis „Zakończył karierę w F1” zamiast „Bez zespołu”.","Retired drivers show “Retired from F1” in the profile instead of “No team”.")+`<br><small style="color:var(--mute)">${L("Wczytaj zapis ponownie, aby zobaczyć.","Reload the save to see it.")}</small>`);
   $("wnLog").textContent=en?"Full changelog":"Pełny changelog"; $("wnGo").textContent=en?"Got it":"Rozumiem";
   _modOpen("whatsnew"); }
 /** Closes the What's new dialog. */
@@ -6773,6 +6868,7 @@ ENRX.push([/^Znaleziono (\d+) modeli: (.+?)\. Wybrany: (.+)$/,"Found $1 models: 
 ENRX.push([/^Wyniki · (.+)$/,(m,r)=>"Results · "+(trStr(r)||r)]);
 ENRX.push([/^(\d+) w akademii$/,"$1 in the academy"]);
 ENRX.push([/^▲ Awans do F1 · (.+)$/,"▲ Promotion to F1 · $1"]);
+ENRX.push([/^(▲ )?Awans na rezerwowego(?: · (.+))?$/,(m,u,t)=>(u||"")+"Promotion to Reserve"+(t?" · "+t:"")]);
 ENRX.push([/^▲ Awans do F1$/,"▲ Promotion to F1"]);
 ENRX.push([/^(WYŚCIG GŁÓWNY|WYNIKI WYŚCIGU|LIDER KIEROWCÓW|LIDER KONSTRUKTORÓW|NASTĘPNY WYŚCIG|NAJSZYBSZE OKR\.|WYNIK|JUNIORZY) [·\-–] (.+)$/,(m,p,r)=>(EN[p]||p)+" · "+(trStr(r)||r)]);
 ENRX.push([/^(WYŚCIG GŁÓWNY|WYNIKI WYŚCIGU|LIDER KIEROWCÓW|LIDER KONSTRUKTORÓW|NASTĘPNY WYŚCIG|NAJSZYBSZE OKR\.|WYNIK|JUNIORZY) ·$/,(m,p)=>(EN[p]||p)+" ·"]);
@@ -6888,6 +6984,7 @@ ENRX.push([/^Ta tożsamość obowiązuje od sezonu (\d+)( \(bieżący sezon — 
 ENRX.push([/^nie udało się wczytać (.+) \(szczegóły w logach\)$/,"could not load $1 (details in the logs)"]);
 ENRX.push([/^Nie udało się pobrać modeli: (.+)\. Sprawdź adres serwera i CORS\.$/,"Could not fetch the models: $1. Check the server address and CORS."]);
 Object.assign(EN,{"KONIEC KARIERY":"CAREER ENDS","KAMIEŃ MILOWY":"MILESTONE","REKORD":"RECORD"});
+Object.assign(EN,{"Dołączył do akademii":"Joined the academy"});
 /*EN_DICT_END*/
 langInit();
 </script>
